@@ -202,6 +202,14 @@ footer{background:var(--navy2);border-top:1px solid var(--border);padding:56px 2
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I claim my free business listing?","acceptedAnswer":{"@type":"Answer","text":"Visit DominionLocalBusinessDirectory.com and click Claim Your Listing. Fill out your business information and get access to your free dashboard within 24 hours. No credit card required."}},{"@type":"Question","name":"Is listing my business really free?","acceptedAnswer":{"@type":"Answer","text":"Yes — basic business listings are completely free forever. No credit card, no contracts, no hidden fees. You can upgrade to featured listings starting at $97 per month anytime."}},{"@type":"Question","name":"What states does the directory cover?","acceptedAnswer":{"@type":"Answer","text":"Dominion Local Business Directory covers all 50 states and hundreds of cities across America — from small towns in East Texas to major metros like New York City, Los Angeles, and Chicago."}},{"@type":"Question","name":"How many business categories are available?","acceptedAnswer":{"@type":"Answer","text":"We cover 50+ business categories including home services, automotive, restaurants, medical, legal, beauty, real estate, technology, education, and more."}}]}
 </script>
+<script>
+/* GA4, delayed: the tag loads on the first scroll, click, key press or touch, or 3.5 seconds after load,
+   so it never competes with the first paint. Phone taps are queued as events either way. */
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0ESKKZ1GPM');
+(function(){var done=false,ev=['scroll','click','keydown','touchstart'];function load(){if(done)return;done=true;ev.forEach(function(e){removeEventListener(e,load,{passive:true});});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-0ESKKZ1GPM';document.head.appendChild(s);}
+ev.forEach(function(e){addEventListener(e,load,{passive:true,once:true});});addEventListener('load',function(){setTimeout(load,3500);});})();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a){gtag('event','phone_call_click',{phone_number:a.getAttribute('href').slice(4),link_url:location.pathname});}},true);
+</script>
 </head>
 <body>
 
