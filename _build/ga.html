@@ -1,0 +1,8 @@
+<script>
+/* GA4, delayed: the tag loads on the first scroll, click, key press or touch, or 3.5 seconds after load,
+   so it never competes with the first paint. Phone taps are queued as events either way. */
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0ESKKZ1GPM');
+(function(){var done=false,ev=['scroll','click','keydown','touchstart'];function load(){if(done)return;done=true;ev.forEach(function(e){removeEventListener(e,load,{passive:true});});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-0ESKKZ1GPM';document.head.appendChild(s);}
+ev.forEach(function(e){addEventListener(e,load,{passive:true,once:true});});addEventListener('load',function(){setTimeout(load,3500);});})();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a){gtag('event','phone_call_click',{phone_number:a.getAttribute('href').slice(4),link_url:location.pathname});}},true);
+</script>

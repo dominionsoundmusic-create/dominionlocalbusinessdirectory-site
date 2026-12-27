@@ -1,202 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Claim Your Free Business Listing | Dominion Local Business Directory</title>
-<meta name="description" content="Your business may already be listed. Claim your free listing today and take control of how customers find you online.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--navy:#0A1628;--navy2:#0F1E35;--navy3:#162544;--gold:#C9A84C;--gold-light:#E8C97A;--gold-dark:#A8832A;--text:#F5F0E8;--muted:#8B9AB0;--border:#1E3050;--green:#22C55E}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--navy);color:var(--text);line-height:1.6}
-a{color:inherit;text-decoration:none}
-nav{background:rgba(10,22,40,.98);backdrop-filter:blur(20px);border-bottom:1px solid rgba(201,168,76,.15);position:sticky;top:0;z-index:1000;padding:0 24px}
-.nav-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{display:flex;align-items:center;gap:12px}
-.logo-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.4rem}
-.logo-text{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--gold-light)}
-.nav-cta{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--navy);font-weight:700;padding:10px 24px;border-radius:8px;font-size:.88rem}
-.hero{background:linear-gradient(160deg,#0A1628,#0F1E35 50%,#0A1628);padding:80px 24px 60px;text-align:center;position:relative}
-.hero::after{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(201,168,76,.07) 0%,transparent 65%);pointer-events:none}
-h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,4.5vw,3.2rem);font-weight:900;margin-bottom:16px}
-h1 span{color:var(--gold)}
-.sub{color:var(--muted);max-width:560px;margin:0 auto 16px;font-size:1.05rem}
-.urgency{display:inline-block;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.3);color:var(--gold);padding:8px 20px;border-radius:20px;font-size:.85rem;font-weight:600;margin-bottom:40px}
-.container{max-width:1100px;margin:0 auto;padding:56px 24px}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-.form-box{background:var(--navy2);border:1px solid var(--border);border-radius:20px;padding:40px}
-.form-box h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin-bottom:8px}
-.form-box p{color:var(--muted);font-size:.9rem;margin-bottom:28px}
-.form-group{margin-bottom:20px}
-.form-group label{display:block;font-size:.85rem;font-weight:600;color:var(--gold);margin-bottom:8px;text-transform:uppercase;letter-spacing:.05em}
-.form-group input,.form-group select,.form-group textarea{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:10px;color:var(--text);font-size:.95rem;padding:14px 16px;outline:none;font-family:'Inter',sans-serif;transition:.2s}
-.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold);background:rgba(201,168,76,.04)}
-.form-group input::placeholder,.form-group textarea::placeholder{color:var(--muted)}
-.form-group select option{background:var(--navy2)}
-.form-group textarea{resize:vertical;min-height:100px}
-.submit-btn{width:100%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--navy);font-weight:800;padding:16px;border-radius:10px;border:none;font-size:1.05rem;cursor:pointer;font-family:'Inter',sans-serif;transition:.2s;margin-top:8px}
-.submit-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.3)}
-.benefits{display:flex;flex-direction:column;gap:20px}
-.benefit{display:flex;align-items:flex-start;gap:16px;background:var(--navy2);border:1px solid var(--border);border-radius:14px;padding:22px}
-.benefit-icon{font-size:2rem;flex-shrink:0}
-.benefit h3{font-size:1rem;font-weight:700;margin-bottom:4px}
-.benefit p{color:var(--muted);font-size:.88rem}
-.packages{margin-top:32px}
-.packages h3{font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:16px;color:var(--gold-light)}
-.pkg-grid{display:flex;flex-direction:column;gap:12px}
-.pkg{background:var(--navy2);border:1px solid var(--border);border-radius:12px;padding:18px;display:flex;align-items:center;justify-content:space-between}
-.pkg.featured{border-color:rgba(201,168,76,.4)}
-.pkg-name{font-weight:700;font-size:.95rem}
-.pkg-desc{font-size:.8rem;color:var(--muted);margin-top:2px}
-.pkg-price{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--gold);text-align:right}
-.pkg-price span{font-family:'Inter',sans-serif;font-size:.75rem;font-weight:400;color:var(--muted);display:block}
-footer{background:var(--navy2);border-top:1px solid var(--border);padding:28px 24px;text-align:center;font-size:.82rem;color:var(--muted)}
-footer a{color:var(--gold)}
-@media(max-width:768px){.two-col{grid-template-columns:1fr}}
-</style>
-<meta property="og:type" content="website">
-<meta property="og:title" content="Claim Your Free Business Listing | Dominion Local Business Directory">
-<meta property="og:description" content="Your business may already be listed. Claim it free today — no credit card required.">
-<link rel="canonical" href="https://dominionlocalbusinessdirectory.com/claim.html">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg"><script>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add Your Business Free | East Texas Directory</title><meta name="description" content="Add your East Texas business to our local directory for free, fix a listing, or have one taken off. No card and no website needed."><link rel="canonical" href="https://dominionlocalbusinessdirectory.com/claim.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Add Your Business Free | East Texas Directory"><meta property="og:description" content="Add your East Texas business to our local directory for free, fix a listing, or have one taken off. No card and no website needed."><meta property="og:url" content="https://dominionlocalbusinessdirectory.com/claim.html"><meta property="og:image" content="https://dominionlocalbusinessdirectory.com/images/shop-lights.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-var.woff2" crossorigin><link rel="preload" as="image" imagesrcset="/images/w/shop-lights-480.webp 480w, /images/w/shop-lights-800.webp 800w, /images/w/shop-lights-1200.webp 1200w, /images/w/shop-lights-1600.webp 1600w, /images/w/shop-lights-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<style>@font-face{font-family:Inter;src:url(/fonts/inter-latin-var.woff2) format("woff2");font-weight:100 900;font-display:swap}:root{--navy:#0F1E35;--deep:#0A1628;--gold:#E8C97A;--gd:#C9A84C;--ink:#14202F;--rail:clamp(22px,5.5vw,140px)}*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:90px}body{font:400 18px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:#fff}img{max-width:100%;height:auto;display:block}a{color:#0B4A8F}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:10px;z-index:99}:focus-visible{outline:3px solid #1D6FD1;outline-offset:3px}.navy :focus-visible,header :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:#fff}.quote{background:var(--gold);color:var(--deep);padding:8px var(--rail);font-size:15px;text-align:center}header{position:sticky;top:0;z-index:20;background:var(--navy);border-bottom:3px solid var(--gd);padding:12px var(--rail);display:flex;align-items:center;gap:26px;flex-wrap:wrap}.logo img{width:270px}nav{display:flex;gap:26px;margin-left:auto}nav a{color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:8px 0}nav a:hover{color:var(--gold);text-decoration:underline}.lang{display:inline-flex;border:2px solid var(--gold);border-radius:99px;overflow:hidden}.lang button{border:0;background:transparent;color:#fff;font:700 15px/1 Inter,sans-serif;padding:10px 14px;cursor:pointer}.lang button[aria-pressed=true]{background:var(--gold);color:var(--deep)}.menu{display:none;background:var(--gold);color:var(--deep);border:0;border-radius:8px;font:700 16px/1 Inter,sans-serif;padding:12px 16px;cursor:pointer}.hero{position:relative;padding:0;min-height:min(560px,72vh);display:flex;align-items:center;background:var(--navy);overflow:hidden}.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,22,40,.93) 0,rgba(10,22,40,.78) 42%,rgba(10,22,40,.12) 82%)}.hero>div{position:relative;z-index:1;padding:56px var(--rail);max-width:900px;color:#fff;box-sizing:content-box}h1,h2,h3{line-height:1.2;text-wrap:balance}h1{font-size:clamp(34px,4.6vw,60px);font-weight:800;margin-bottom:18px}.hero p{font-size:clamp(18px,1.6vw,22px)}h2{font-size:clamp(27px,2.8vw,38px);font-weight:800;margin-bottom:18px;color:var(--navy)}section{padding:60px var(--rail)}section p+p,section p+h2,.two ul{margin-top:16px}section p+h2{margin-top:38px}.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px!important}.btn{display:inline-block;background:var(--gold);color:var(--deep);border:2px solid var(--gd);font:700 17px/1.2 Inter,sans-serif;padding:14px 22px;border-radius:9px;text-decoration:none;cursor:pointer}.btn:hover{background:#F4DC9C}.ghost{background:rgba(10,22,40,.6);color:#fff;border-color:#fff}.ghost:hover{background:var(--deep)}.ghost2{background:#fff;color:var(--navy);border-color:var(--navy)}.ghost2:hover{background:#E3ECF7}.listen{padding:16px var(--rail)}.listen+section:not(.navy){padding-top:34px}.listen button{background:var(--navy);color:#fff;border:2px solid var(--gd);border-radius:99px;font:700 16px/1 Inter,sans-serif;padding:13px 20px;cursor:pointer}.listen[hidden]{display:none}.search{display:grid;grid-template-columns:2fr 1.3fr 1fr;gap:16px;background:var(--navy);padding:22px;border-radius:12px;color:#fff}.search[hidden]{display:none}label{font-weight:600;font-size:16px;display:block}input,select,textarea{display:block;width:100%;margin-top:7px;font:400 17px/1.4 Inter,sans-serif;color:var(--ink);background:#fff;border:2px solid #5B6B80;border-radius:8px;padding:12px}::placeholder{color:#5B6B80;opacity:1}#count{font-weight:700;margin:18px 0}.grid{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;margin:22px 0 26px}.card{flex:0 0 calc((100% - 48px)/3);border:2px solid var(--navy);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}.card[hidden]{display:none}.card h3{background:var(--navy);color:#fff;padding:16px 20px;font-size:21px}.card>div{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}.card .cat{font-weight:700;color:#7A5607;margin-bottom:8px}.card .cat+p{margin-top:0}dl{margin:14px 0 18px;font-size:16.5px}dt{font-weight:700;color:var(--navy)}dd{margin:0 0 8px}.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto!important}.act .btn{font-size:16px;padding:12px 15px}.fix{font-size:16px}.navy{background:var(--navy);color:#fff}.navy h2{color:var(--gold)}.navy a:not(.btn){color:var(--gold)}.gold{background:var(--gold)}.towns{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}.town{background:var(--gold);color:var(--deep)!important;border-radius:12px;overflow:hidden;text-decoration:none;padding-bottom:16px}.town img{width:100%;aspect-ratio:4/3;object-fit:cover}.town b{display:block;font-size:22px;padding:14px 16px 0}.town span{padding:0 16px}.town:hover b{text-decoration:underline}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;list-style:none;padding:0;margin:22px 0;counter-reset:s}.steps li{background:var(--navy);color:#fff;border-radius:12px;padding:22px;counter-increment:s}.steps b{display:block;font-size:21px;color:var(--gold)}.steps b:before{content:counter(s) ". "}.two{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(26px,4vw,64px);align-items:center}.two figure{margin:0}.two img{width:100%;border-radius:12px;max-height:460px;object-fit:cover}.flip figure{order:-1}.two:not(.navy)+.two{padding-top:0}.faqs{display:grid;gap:14px}details{background:var(--navy);color:#fff;border-radius:10px;padding:0 20px}summary{cursor:pointer;font-weight:700;font-size:19px;padding:17px 0}details p{padding:0 0 18px}.form{display:grid;grid-template-columns:1fr 1fr;gap:20px}.form .w{grid-column:1/-1;margin-top:0}.hp{position:absolute;left:-9999px}footer{background:var(--deep);color:#E6ECF4;padding:44px var(--rail);font-size:16px}footer p+p{margin-top:16px}footer a{color:var(--gold)}.fl{display:flex;flex-wrap:wrap;gap:10px 26px;font-weight:600;font-size:17px}body{top:0!important}.skiptranslate iframe{display:none!important}@media(max-width:1180px){.menu{display:block}header{gap:14px}.lang{margin-left:auto}nav{display:none;order:9;width:100%;flex-direction:column;gap:4px;margin:0}nav.open{display:flex}nav a{padding:12px 0;font-size:19px}.card{flex-basis:calc((100% - 24px)/2)}.towns{grid-template-columns:repeat(3,1fr)}}@media(max-width:720px){section{padding:44px var(--rail)}.logo img{width:178px}.lang button{padding:9px 10px;font-size:14px}.menu{padding:11px 12px;font-size:15px}header{gap:10px;padding:10px 16px}.card{flex-basis:100%}.search,.steps,.two,.form{grid-template-columns:1fr}.towns{grid-template-columns:1fr 1fr}.flip figure{order:0}.hero:after{background:rgba(10,22,40,.74)}.hero>div{padding:44px var(--rail);box-sizing:border-box}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We do not ask for a card, and there is no paid level to upgrade to."}}, {"@type": "Question", "name": "Do I need a website?", "acceptedAnswer": {"@type": "Answer", "text": "No. A working phone number and a town are enough."}}, {"@type": "Question", "name": "Can I ask you to remove my business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose Take my listing off, and we will remove it."}}]}</script>
+<script>
 /* GA4, delayed: the tag loads on the first scroll, click, key press or touch, or 3.5 seconds after load,
    so it never competes with the first paint. Phone taps are queued as events either way. */
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0ESKKZ1GPM');
 (function(){var done=false,ev=['scroll','click','keydown','touchstart'];function load(){if(done)return;done=true;ev.forEach(function(e){removeEventListener(e,load,{passive:true});});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-0ESKKZ1GPM';document.head.appendChild(s);}
 ev.forEach(function(e){addEventListener(e,load,{passive:true,once:true});});addEventListener('load',function(){setTimeout(load,3500);});})();
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a){gtag('event','phone_call_click',{phone_number:a.getAttribute('href').slice(4),link_url:location.pathname});}},true);
-</script>
-</head>
-<body>
-<nav>
-  <div class="nav-inner">
-    <a href="index.html" class="logo"><img src="/images/dominion-logo.svg" alt="Dominion Local Business Directory" data-d="1" width="370" height="64" style="height:36px;width:auto;display:block;max-width:100%"></a>
-    <a href="index.html" class="nav-cta">← Back to Directory</a>
-  </div>
-</nav>
-
-<div class="hero">
-  <div class="urgency">⚠️ Your Business Is Already Listed — Claim It Before A Competitor Does</div>
-  <h1>Claim Your <span>Free Business Listing</span></h1>
-  <p class="sub">Take control of how thousands of customers find your business online. Free forever — no credit card required.</p>
-</div>
-
-<div class="container">
-  <div class="two-col">
-    <div>
-      <div class="form-box">
-        <h2>Claim Your Listing</h2>
-        <p>Fill out the form below and we'll verify your business and give you access to your free dashboard within 24 hours.</p>
-
-        <div class="form-group">
-          <label>Business Name</label>
-          <input type="text" placeholder="Your Business Name">
-        </div>
-        <div class="form-group">
-          <label>Your Name</label>
-          <input type="text" placeholder="First & Last Name">
-        </div>
-        <div class="form-group">
-          <label>Phone Number</label>
-          <input type="tel" placeholder="(555) 000-0000">
-        </div>
-        <div class="form-group">
-          <label>Email Address</label>
-          <input type="email" placeholder="you@yourbusiness.com">
-        </div>
-        <div class="form-group">
-          <label>Business Category</label>
-          <select>
-            <option>Select a category...</option>
-            <option>HVAC & Air Conditioning</option>
-            <option>Plumbing</option>
-            <option>Electrical</option>
-            <option>Roofing</option>
-            <option>Restaurants</option>
-            <option>Auto Repair</option>
-            <option>Dentists</option>
-            <option>Law Firms</option>
-            <option>Real Estate</option>
-            <option>Web Design</option>
-            <option>AI Services</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label>City & State</label>
-          <input type="text" placeholder="Dallas, Texas">
-        </div>
-        <div class="form-group">
-          <label>Website (Optional)</label>
-          <input type="url" placeholder="https://yourbusiness.com">
-        </div>
-        <div class="form-group">
-          <label>Tell Us About Your Business</label>
-          <textarea placeholder="Brief description of your services..."></textarea>
-        </div>
-        <button class="submit-btn">Claim My Free Listing Now →</button>
-        <p style="text-align:center;font-size:.78rem;color:var(--muted);margin-top:12px">✅ 100% Free · No Credit Card · No Contracts</p>
-      </div>
-    </div>
-
-    <div>
-      <div class="benefits">
-        <div class="benefit">
-          <span class="benefit-icon">🆓</span>
-          <div><h3>Free Forever Basic Listing</h3><p>Your business name, address, phone, hours, and category — always free. No strings attached.</p></div>
-        </div>
-        <div class="benefit">
-          <span class="benefit-icon">📸</span>
-          <div><h3>Upload Your Own Photos</h3><p>Add up to 10 photos of your business, team, and work. Show customers what makes you great.</p></div>
-        </div>
-        <div class="benefit">
-          <span class="benefit-icon">🔐</span>
-          <div><h3>Password Protected Dashboard</h3><p>Your own private login to manage your listing, update info, and see how many people found you.</p></div>
-        </div>
-        <div class="benefit">
-          <span class="benefit-icon">📊</span>
-          <div><h3>Track Your Listing Views</h3><p>See how many people viewed your listing, clicked your phone number, and visited your website.</p></div>
-        </div>
-        <div class="benefit">
-          <span class="benefit-icon">⭐</span>
-          <div><h3>Collect & Respond to Reviews</h3><p>Let customers leave reviews directly on your listing and respond to build trust.</p></div>
-        </div>
-      </div>
-
-      <div class="packages">
-        <h3>Upgrade Anytime — Optional</h3>
-        <div class="pkg-grid">
-          <div class="pkg">
-            <div><div class="pkg-name">🆓 Basic Listing</div><div class="pkg-desc">Name, address, phone, hours, category</div></div>
-            <div class="pkg-price">Free<span>forever</span></div>
-          </div>
-          <div class="pkg featured">
-            <div><div class="pkg-name">⭐ Featured Listing</div><div class="pkg-desc">Top of category · Photos · Priority placement</div></div>
-            <div class="pkg-price">$97<span>/month</span></div>
-          </div>
-          <div class="pkg">
-            <div><div class="pkg-name">✅ Verified Badge</div><div class="pkg-desc">Blue checkmark · Builds instant trust</div></div>
-            <div class="pkg-price">$47<span>/month</span></div>
-          </div>
-          <div class="pkg">
-            <div><div class="pkg-name">🎬 Premium Profile</div><div class="pkg-desc">Video embed · Extended description · Priority support</div></div>
-            <div class="pkg-price">$197<span>/month</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<footer>
-  <p><a href="index.html">Home</a> · <a href="states.html">Browse by State</a> · <a href="categories.html">Categories</a></p>
-  <p style="margin-top:8px">© 2025 Dominion Local Business Directory · East Texas, USA · Part of the <a href="https://dominionaiagency.com">Dominion Brand Family</a></p>
-</footer>
-<div id="gt-bar" style="position:fixed;top:0;left:0;right:0;height:34px;z-index:10000;background:#0b1220;border-bottom:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:flex-end;padding:0 12px;box-sizing:border-box"><div id="gt-wrap" style="display:flex;align-items:center;gap:6px;color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:3px 12px;font:600 13px/1.2 system-ui,-apple-system,Segoe UI,sans-serif;cursor:pointer"><span aria-hidden="true">&#127760;</span><span id="gt-label">Espa&ntilde;ol</span><div id="google_translate_element"></div></div></div>
-<style>#gt-wrap .goog-te-gadget-simple{background:transparent!important;border:0!important;padding:0!important;font-size:13px!important}#gt-wrap .goog-te-gadget-simple a,#gt-wrap .goog-te-gadget-simple span{color:#fff!important;border:0!important}#gt-wrap .goog-te-gadget-icon{display:none}body{top:0!important}.scripture-bar{min-height:34px;box-sizing:border-box}.skiptranslate iframe.goog-te-banner-frame{display:none!important}</style>
-<script>(function(){var H=34,b=document.body;b.style.paddingTop=((parseFloat(getComputedStyle(b).paddingTop)||0)+H)+'px';document.documentElement.style.scrollPaddingTop=H+'px';var all=b.getElementsByTagName('*');for(var i=0;i<all.length;i++){var el=all[i];if(el.id==='gt-bar'||(el.closest&&el.closest('#gt-bar')))continue;var cs=getComputedStyle(el);if((cs.position==='fixed'||cs.position==='sticky')&&cs.top!=='auto'&&parseFloat(cs.top)<150){el.style.setProperty('top',(parseFloat(cs.top)+H)+'px','important');}}var mb=0;for(var j=0;j<all.length;j++){var e2=all[j],c2=getComputedStyle(e2);if(c2.position==='fixed'&&e2.getBoundingClientRect().top<160){var bt=e2.getBoundingClientRect().bottom;if(bt<220&&bt>mb)mb=bt;}}var q=document.querySelector('.quote-bar');if(q&&getComputedStyle(q).position==='static'){var qt=q.getBoundingClientRect().top+window.scrollY;if(qt<mb)q.style.marginTop=(mb-qt)+'px';}})();
-function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'es,pt,fr,zh-CN,vi,ko,tl',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');var l=document.getElementById('gt-label');if(l)l.style.display='none';}
-(function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';s.async=true;document.body.appendChild(s);}['mousemove','scroll','touchstart','keydown'].forEach(function(e){window.addEventListener(e,go,{once:true,passive:true});});var w=document.getElementById('gt-wrap');if(w)w.addEventListener('click',go);setTimeout(go,3000);})();</script>
-</body>
-</html>
+</script></head><body><a class="skip" href="#main">Skip to the page</a>
+<div class="quote"><p>&ldquo;I believe the unbelievable, I receive the impossible, because it&rsquo;s doable.&rdquo; <b>&mdash; Jesse Duplantis</b></p></div>
+<header><a href="/" class="logo notranslate" aria-label="Dominion Local Business Directory home"><img src="/images/dominion-logo.svg" alt="Dominion Local Business Directory" width="370" height="64"></a>
+<nav id="nav" aria-label="Main"><a href="/#listings">All listings</a><a href="/#towns">Towns</a><a href="/how-we-check/">How we check</a><a href="/claim.html">Add your business</a></nav>
+<span class="lang notranslate" translate="no" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-lang="es" aria-pressed="false" aria-label="Espa&ntilde;ol">ES</button></span>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button></header>
+<main id="main"><section class="hero"><img src="/images/shop-lights.jpg" srcset="/images/w/shop-lights-480.webp 480w, /images/w/shop-lights-800.webp 800w, /images/w/shop-lights-1200.webp 1200w, /images/w/shop-lights-1600.webp 1600w, /images/w/shop-lights-1920.webp 1920w" sizes="100vw" alt="Woman opening the door of a downtown shop with lights in the trees" width="1920" height="1080" fetchpriority="high" loading="eager" decoding="async"><div><h1>Add your business for free</h1><p>Send us the basics and we will check them and post your listing. You can also use this form to fix a listing or have it taken off.</p></div></section>
+<div class="listen" hidden><button type="button" id="listen">Listen to this page</button></div>
+<section class="navy" id="form"><h2>Tell us about your business</h2><form name="free-listing" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-fax" class="form"><input type="hidden" name="form-name" value="free-listing"><p class="hp"><label>Leave this empty <input name="company-fax" tabindex="-1" autocomplete="off"></label></p>
+<label>What do you need?<select name="request" id="request" required><option>Add my business (free)</option><option>Fix my listing</option><option>Take my listing off</option></select></label>
+<label>Business name<input name="business" id="business" required autocomplete="organization"></label><label>Your name<input name="name" required autocomplete="name"></label>
+<label>Email<input type="email" name="email" required autocomplete="email"></label><label>Business phone<input type="tel" name="phone" required autocomplete="tel"></label>
+<label>Town<input name="town" required placeholder="Longview"></label><label>Type of business<select name="type" required><option value="">Choose one</option><option>Auto Repair</option><option>Florist</option><option>Heating, Air and Plumbing</option><option>Pest Control</option><option>Plumbing</option><option>Restaurant</option><option>Tree Service</option><option>Winery and Event Venue</option><option>Woodwork and Furniture Repair</option><option>Something else</option></select></label>
+<label class="w">Website or Facebook page, if you have one<input name="website" placeholder="www."></label>
+<label class="w">What should we know?<textarea name="details" rows="5" placeholder="What you do, your hours, or what needs fixing"></textarea></label>
+<p class="w"><button class="btn" type="submit">Send it</button></p><p class="w">We use this only to handle your listing and to write back to you about it. See our <a href="/privacy/">privacy page</a>.</p></form></section><section class="two"><div><h2>What happens next</h2><p>A person reads every form. We check the phone number and town, write a short description and email you when it is posted. If something does not match, we ask you first.</p><p>If you want a listing taken off, tell us which one. You do not have to give a reason.</p></div><figure><img src="/images/owner-laptop.jpg" srcset="/images/w/owner-laptop-480.webp 480w, /images/w/owner-laptop-800.webp 800w, /images/w/owner-laptop-1200.webp 1200w" sizes="(max-width:800px) 92vw, 46vw" alt="Business owner typing at a desk by a window" width="1200" height="686" loading="lazy" decoding="async"></figure></section><section class="two flip"><div><h2>What a free listing includes</h2><ul><li>Your business name, town and phone number</li><li>Your address and hours, if you want them shown</li><li>A link to your website or Facebook page</li><li>A short, plain description of what you do</li></ul></div><figure><img src="/images/oak-pasture.jpg" srcset="/images/w/oak-pasture-480.webp 480w, /images/w/oak-pasture-800.webp 800w, /images/w/oak-pasture-1200.webp 1200w" sizes="(max-width:800px) 92vw, 46vw" alt="Oak tree and fence in a Texas pasture at sunset" width="1200" height="675" loading="lazy" decoding="async"></figure></section><section class="gold"><h2>Questions people ask</h2><div class="faqs"><details><summary>Is it really free?</summary><p>Yes. We do not ask for a card, and there is no paid level to upgrade to.</p></details><details><summary>Do I need a website?</summary><p>No. A working phone number and a town are enough.</p></details><details><summary>Can I ask you to remove my business?</summary><p>Yes. Choose Take my listing off, and we will remove it.</p></details></div></section></main>
+<footer><p class="fl"><a href="/longview-tx/">Longview</a><a href="/tyler-tx/">Tyler</a><a href="/kilgore-tx/">Kilgore</a><a href="/gilmer-tx/">Gilmer</a><a href="/marshall-tx/">Marshall</a><a href="/how-we-check/">How we check</a><a href="/claim.html">Add your business</a><a href="/privacy/">Privacy</a></p>
+<p>Dominion Local Business Directory is run by Maurice Johnson of Dominion Digital Group in East Texas. He also runs <a href="https://dominionwebdesignpro.com/">Dominion Web Design Pro</a>, which builds websites for small businesses. A listing here is not a recommendation or a review.</p>
+<p>The quotation above is shared as an encouraging saying. Jesse Duplantis and Jesse Duplantis Ministries are not connected with this website in any way. They did not write, review or endorse it.</p>
+<p>&copy; 2026 Dominion Local Business Directory</p></footer>
+<div id="google_translate_element" hidden></div><script src="/site.js" defer></script></body></html>

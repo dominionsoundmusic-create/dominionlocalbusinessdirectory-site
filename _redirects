@@ -20,14 +20,24 @@
 /blog/*  /  301
 /blog  /  301
 
-/home /index.html 301
-/directory /index.html 301
+/home / 301
+/directory / 301
 /list-your-business /claim.html 301
 /claim-listing /claim.html 301
 /add-business /claim.html 301
 
-# Sep 11 2026 - templated city pages retired; wildcards send them to the hub.
-/articles/*  /articles/  301
-/cities/*  /cities/  301
-/services/*  /services/  301
-/states/*  /states/  301
+# Dec 27 2026 - rebuilt as an East Texas directory; the empty state, city, category and guide pages are gone.
+/categories.html  /  301
+/categories  /  301
+/states.html  /  301
+/states  /  301
+/articles.html  /  301
+/articles  /  301
+/articles/*  /  301
+/cities  /  301
+/cities/*  /  301
+/services  /  301
+/services/*  /  301
+/states/*  /  301
+/sitemap-index.xml  /sitemap.xml  301
+/_build/*  /404.html  404!
