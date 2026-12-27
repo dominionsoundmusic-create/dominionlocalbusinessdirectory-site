@@ -39,16 +39,16 @@
   var f=$("search");
   if(f){
     f.hidden=false;var cards=[].slice.call(document.querySelectorAll("#listings .card"));
-    var run=function(){
+    var all=false;var run=function(){
       var w=$("q").value.toLowerCase().split(/\s+/).filter(Boolean),c=$("c").value,t=$("t").value,n=0;
       cards.forEach(function(x){
         var s=(x.textContent+" "+x.dataset.c).toLowerCase();
         var ok=(!c||x.dataset.c===c)&&(!t||x.dataset.t===t)&&w.every(function(k){return s.indexOf(k)>-1||(k.length>3&&s.indexOf(k.replace(/s$/,""))>-1)});
         x.hidden=!ok;if(ok)n++;
       });
-      $("count").textContent=n+(n===1?" business":" businesses");$("none").hidden=n>0;
+      var q=w.length||c||t;if(!q&&!all){cards.forEach(function(x,i){x.hidden=i>11})}$("morep").hidden=!!(q||all);$("count").textContent=(!q&&!all?"Showing 12 of ":"")+n+(n===1?" business":" businesses");$("none").hidden=n>0;
     };
-    f.addEventListener("input",run);f.addEventListener("change",run);f.addEventListener("submit",function(e){e.preventDefault();run()});
+    $("more").addEventListener("click",function(){all=true;run()});run();f.addEventListener("input",run);f.addEventListener("change",run);f.addEventListener("submit",function(e){e.preventDefault();run()});
   }
   /* "Is this yours?" links fill in the business name */
   var b=$("business"),v=new URLSearchParams(location.search).get("business");
