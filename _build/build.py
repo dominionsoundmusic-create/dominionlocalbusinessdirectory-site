@@ -43,7 +43,7 @@ def page(path,title,desc,h1,sub,hero,body,faqs=(),ld=(),cta=True,noindex=False):
 <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-var.woff2" crossorigin><link rel="preload" as="image" imagesrcset="{srcset(hero)}" imagesizes="100vw" fetchpriority="high">
 <style>{CSS}</style>{"".join('<script type="application/ld+json">'+json.dumps(x,ensure_ascii=False).replace("</","<\\/")+"</script>" for x in lds)}
 {GA}</head><body><a class="skip" href="#main">Skip to the page</a>
-<div class="quote"><p>&ldquo;I believe the unbelievable, I receive the impossible, because it&rsquo;s doable.&rdquo; <b>&mdash; Jesse Duplantis</b></p></div>
+<div class="quote notranslate" translate="no"><p>&ldquo;I believe the unbelievable, I receive the impossible, because it&rsquo;s doable.&rdquo; <b>&mdash; Jesse Duplantis</b></p></div>
 <header><a href="/" class="logo notranslate" aria-label="Dominion Local Business Directory home"><img src="/images/dominion-logo.svg" alt="Dominion Local Business Directory" width="370" height="64"></a>
 <nav id="nav" aria-label="Main">{"".join(f'<a href="{u}">{t}</a>' for u,t in NAV)}</nav>
 <span class="lang notranslate" translate="no" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-lang="es" aria-pressed="false" aria-label="Espa&ntilde;ol">ES</button></span>
