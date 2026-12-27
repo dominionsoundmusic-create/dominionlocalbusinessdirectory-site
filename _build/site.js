@@ -53,6 +53,23 @@
   /* "Is this yours?" links fill in the business name */
   var b=$("business"),v=new URLSearchParams(location.search).get("business");
   if(b&&v){b.value=v.slice(0,80).replace(/[^a-z0-9-]/gi,"").split("-").map(function(s){return s.charAt(0).toUpperCase()+s.slice(1)}).join(" ");$("request").selectedIndex=1;$("form").scrollIntoView();}
+  if(b&&/ask=featured/.test(location.search)){$("request").selectedIndex=3;$("form").scrollIntoView();}
+  /* Pictures on the sign-up form: check size and permission before sending */
+  var fe=$("ferr");
+  if(fe){var F=fe.closest("form");F.addEventListener("submit",function(ev){
+    var fs=[].slice.call(F.querySelectorAll("input[type=file]")).map(function(x){return x.files[0]}).filter(Boolean),z=fs.reduce(function(t,x){return t+x.size},0),m="";
+    if(z>7e6)m="Those pictures are too big to send together. Please pick smaller ones, under 7 MB in all.";
+    else if(fs.length&&!F.elements["photo-permission"].checked)m="Please tick the box that says we may show your pictures.";
+    fe.textContent=m;fe.hidden=!m;if(m){ev.preventDefault();fe.scrollIntoView({block:"center"})}
+  })}
+  /* Featured pages: photos, video, sharing */
+  var D=$("big");
+  if(D){
+    document.querySelectorAll("[data-full]").forEach(function(x){x.addEventListener("click",function(){var i=D.querySelector("img");i.src=x.dataset.full;i.alt=x.querySelector("img").alt;D.showModal()})});
+    $("bigx").addEventListener("click",function(){D.close()});D.addEventListener("click",function(ev){if(ev.target===D)D.close()});
+    document.querySelectorAll("[data-yt]").forEach(function(x){x.addEventListener("click",function(){var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+x.dataset.yt+"?autoplay=1&rel=0";i.allow="autoplay; encrypted-media; fullscreen";i.title="Video";x.replaceWith(i)})});
+    $("share").addEventListener("click",function(){var u=location.origin+location.pathname;if(navigator.share)navigator.share({title:document.title,url:u}).catch(function(){});else navigator.clipboard.writeText(u).then(function(){$("shared").textContent="Link copied"})});
+  }
   /* Listen to this page: the browser's own voice, nothing downloaded */
   var S=window.speechSynthesis,l=$("listen"),on=false;
   if(S&&l){
