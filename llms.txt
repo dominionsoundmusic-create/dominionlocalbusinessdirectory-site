@@ -2,7 +2,7 @@
 
 > A free local business directory for all 50 states, where every listing is checked before it is posted and shows the date it was checked.
 
-Run by Maurice Johnson of Dominion Digital Group in East Texas. Businesses in all 50 states can join. The community pages open now are in Texas: 75 businesses in 15 communities, last checked December 27, 2026.
+Run by Maurice Johnson of Dominion Digital Group in East Texas. Businesses in all 50 states can join. The community pages open now are in Texas: 78 businesses in 15 communities, last checked December 27 and 28, 2026.
 
 ## How listings are checked
 Phone numbers, addresses and hours are read on each business's own website and dated. Nothing is copied from Google, Yelp or other directories. When an owner has no website, the details are confirmed with the owner. There are no star ratings or reviews, and a listing is not a recommendation.
@@ -22,7 +22,7 @@ There is no public phone number or street address. Use the form at https://domin
 - [How we check each listing](https://dominionlocalbusinessdirectory.com/how-we-check/)
 
 ## Community pages
-- [Longview, Texas](https://dominionlocalbusinessdirectory.com/longview-tx/): Napps Cooling, Heating & Plumbing, Pither Plumbing, Ledbetter Plumbing, Longview Flower Shop, C & M Tree Service
+- [Longview, Texas](https://dominionlocalbusinessdirectory.com/longview-tx/): Napps Cooling, Heating & Plumbing, Pither Plumbing, Ledbetter Plumbing, ServiceProz, Bird Dog Plumbing, Longview Flower Shop, C & M Tree Service
 - [Tyler, Texas](https://dominionlocalbusinessdirectory.com/tyler-tx/): S & J Automotive, Hughes Automotive, Atlas Automotive, Repco Pest Control, Stanley's Famous Pit BBQ
 - [Kilgore, Texas](https://dominionlocalbusinessdirectory.com/kilgore-tx/): Grace Woodwork, Kilgore Tire & Auto Care, Kilgore Automotive, Bloomtown Flowers & Gifts, The Back Porch
 - [Gilmer, Texas](https://dominionlocalbusinessdirectory.com/gilmer-tx/): Gilmer Discount Tire & Brake, K & G Plumbing, Simply Beautiful Floral Company, Gilmer Flowers & Gardens, Rowdy Creek Ranch Vineyards
@@ -32,7 +32,7 @@ There is no public phone number or street address. Use the form at https://domin
 - [Nacogdoches, Texas](https://dominionlocalbusinessdirectory.com/nacogdoches-tx/): Nacogdoches Floral Company, The Flower Shop & Greenhouse, Wells Automotive Service, Herman Power Tire Service, CC's Smokehouse
 - [Waco, Texas](https://dominionlocalbusinessdirectory.com/waco-tx/): Reed's Flowers, La Fiesta, Streamline Service, Robbins AC & Heating, Ken Baker Services
 - [Waxahachie, Texas](https://dominionlocalbusinessdirectory.com/waxahachie-tx/): Eubank Florist & Gifts, Blooms & More, Frisbee Auto, A&E Automotive Solutions, Tuscan Slice
-- [Georgetown, Texas](https://dominionlocalbusinessdirectory.com/georgetown-tx/): Georgetown Interstate Transmission & Auto Repair, All Things New, Roots Bistro, Tony & Luigi's, Georgie's
+- [Georgetown, Texas](https://dominionlocalbusinessdirectory.com/georgetown-tx/): Georgetown Interstate Transmission & Auto Repair, All Things New, Roots Bistro, Tony & Luigi's, Georgie's, The Golden Rule
 - [New Braunfels, Texas](https://dominionlocalbusinessdirectory.com/new-braunfels-tx/): Clark's Auto Service, Brake Solutions Inc., Blumen-Meisters Flower Market, Naegelin's Bakery, Jones Plumbing
 - [Katy, Texas](https://dominionlocalbusinessdirectory.com/katy-tx/): The Katy Plumbing Company Heating & Air, Katy House of Flowers, Katy Flower Shop, Cinco Car Care, Dillon's Automotive
 - [Missouri City, Texas](https://dominionlocalbusinessdirectory.com/missouri-city-tx/): Collision Clinic, Goose Automotive, MO City Eatz, Oliver's Gourmet, Alex's Kitchen

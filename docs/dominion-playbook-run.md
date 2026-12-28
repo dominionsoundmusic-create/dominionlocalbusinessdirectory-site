@@ -61,3 +61,7 @@ Starting point: 25 pages, 75 listings. The new checker found 136 errors (most we
 - Next: Maurice reads docs/page-plan.md and says yes or no
 
 When Maurice says push: the drafts commit is marked [skip netlify] so it does not cost a deploy. Merge to main with a new commit that does not carry that mark, or the live site will not update.
+
+## Daily additions
+
+- December 28, 2026: 3 listings added, each read on the business's own website: ServiceProz (Longview), Bird Dog Plumbing (Longview) and The Golden Rule (Georgetown). Total 78. Longview now has five plumbing listings and Georgetown has four places to eat. Checker: 0 errors, 0 warnings. No page added.
