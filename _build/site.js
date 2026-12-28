@@ -62,6 +62,39 @@
     else if(fs.length&&!F.elements["photo-permission"].checked)m="Please tick the box that says we may show your pictures.";
     fe.textContent=m;fe.hidden=!m;if(m){ev.preventDefault();fe.scrollIntoView({block:"center"})}
   })}
+  /* Featured page form: up to ten photos, made smaller in the browser so they fit in one send */
+  var ft=$("feat");
+  if(ft&&window.fetch&&HTMLCanvasElement.prototype.toBlob){
+    var pics=[],pk=$("fpics"),pv=$("fprev"),pe=$("perr"),bt=$("fsend"),busy=0;
+    $("pick").hidden=false;$("plain").hidden=true;$("plain").querySelectorAll("input").forEach(function(x){x.disabled=true});
+    var say=function(m){pe.textContent=m;pe.hidden=!m;if(m)pe.scrollIntoView({block:"center"})};
+    var shrink=function(file,max,limit,png){return new Promise(function(ok,no){
+      var u=URL.createObjectURL(file),i=new Image();
+      i.onerror=function(){URL.revokeObjectURL(u);no()};
+      i.onload=function(){
+        var go=function(m,q){var k=Math.min(1,m/Math.max(i.naturalWidth,i.naturalHeight)),c=document.createElement("canvas");c.width=Math.max(1,Math.round(i.naturalWidth*k));c.height=Math.max(1,Math.round(i.naturalHeight*k));var x=c.getContext("2d");if(!png){x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height)}x.drawImage(i,0,0,c.width,c.height);
+          c.toBlob(function(b){if(!b)return no();if(b.size>limit&&m>500)return go(m*.8,Math.max(.6,q-.07));URL.revokeObjectURL(u);ok(b)},png?"image/png":"image/jpeg",q)};
+        go(max,.84)};
+      i.src=u})};
+    var draw=function(){
+      pv.querySelectorAll("img").forEach(function(x){URL.revokeObjectURL(x.src)});pv.textContent="";
+      pics.forEach(function(b,n){var li=document.createElement("li"),im=new Image(),rm=document.createElement("button");im.src=URL.createObjectURL(b);im.alt="Photo "+(n+1);rm.type="button";rm.textContent="Take out";rm.setAttribute("aria-label","Take out photo "+(n+1));rm.onclick=function(){pics.splice(n,1);draw()};li.append(im,rm);pv.append(li)});
+      $("fcount").textContent=pics.length?pics.length+" of 10 photos ready":""};
+    pk.addEventListener("change",function(){
+      var fs=[].slice.call(pk.files),bad=0,over=0;pk.value="";if(!fs.length)return;busy++;$("fcount").textContent="Getting your photos ready...";say("");
+      fs.reduce(function(p,file){return p.then(function(){if(pics.length>=10){over++;return}return shrink(file,1600,600000).then(function(b){pics.push(b)},function(){bad++})})},Promise.resolve()).then(function(){
+        busy--;draw();var m="";if(bad)m=bad+(bad>1?" pictures could not be opened here. Try saving them as JPG first.":" picture could not be opened here. Try saving it as a JPG first.");if(over)m+=(m?" ":"")+"Ten photos is the most, so "+over+(over>1?" were":" was")+" left out.";say(m)})});
+    ft.addEventListener("submit",function(ev){
+      ev.preventDefault();if(busy){say("Your photos are still getting ready. Try again in a moment.");return}
+      say("");bt.disabled=true;bt.textContent="Sending...";
+      var d=new FormData(ft),lg=$("flogo").files[0];d.delete("logo");
+      var stop=function(m){bt.disabled=false;bt.textContent="Send it in";say(m)};
+      (lg?(lg.size<500000?Promise.resolve(lg):shrink(lg,900,600000,/png|webp|gif|svg/.test(lg.type))):Promise.resolve(null)).then(function(l){
+        if(l)d.append("logo",l,lg.size<500000?lg.name:"logo."+(l.type==="image/png"?"png":"jpg"));
+        pics.forEach(function(b,n){d.append("photo-"+(n+1),b,"photo-"+(n+1)+".jpg")});
+        return fetch("/thanks/",{method:"POST",body:d}).then(function(r){if(!r.ok)throw 0;location.href="/thanks/"},function(){throw 0}).catch(function(){stop("That did not go through. Check your internet and press the button again. Your photos are still here.")})
+      },function(){stop("Your logo could not be opened. Try saving it as a JPG or PNG first.")})})
+  }
   /* Featured pages: photos, video, sharing */
   var D=$("big");
   if(D){
