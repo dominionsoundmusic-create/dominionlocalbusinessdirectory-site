@@ -65,3 +65,4 @@ When Maurice says push: the drafts commit is marked [skip netlify] so it does no
 ## Daily additions
 
 - December 28, 2026: 3 listings added, each read on the business's own website: ServiceProz (Longview), Bird Dog Plumbing (Longview) and The Golden Rule (Georgetown). Total 78. Longview now has five plumbing listings and Georgetown has four places to eat. Checker: 0 errors, 0 warnings. No page added.
+- December 28, 2026: Florida opened with one page, /florida/, built after Maurice said yes to it. Five Davie businesses: The Rapacke Law Group (asked to be listed; street kept private; hours taken from the firm's website, 9 to 7, not the 9 to 5 on the form; town as given on the form), Joe Hillman Plumbers, Davie Garage, Field of Flowers and Weston Diner. Total 83 listings, 26 pages. Checker 0 errors; 156 page loads at six widths, 0 problems.
