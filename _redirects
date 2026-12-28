@@ -41,3 +41,5 @@
 /states/*  /  301
 /sitemap-index.xml  /sitemap.xml  301
 /_build/*  /404.html  404!
+/docs/*  /404.html  404!
+/keywords/*  /404.html  404!

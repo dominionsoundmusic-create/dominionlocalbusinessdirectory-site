@@ -1,0 +1,63 @@
+# Dominion Playbook run: dominionlocalbusinessdirectory.com
+
+Run date: December 27, 2026 (night). Playbook: DOMINION-PLAYBOOK.md, version 1. Branch: drafts. Nothing was pushed live and no new page was built.
+
+This site publishes from the top folder of the repo and builds with `_build/build.py`, not into dist/. That was kept, because moving it would change how the live site is served.
+
+Starting point: 25 pages, 75 listings. The new checker found 136 errors (most were search data the playbook asks for and the site did not have yet), and the community pages overlapped by up to 18.9%.
+
+## Phase 1: Facts and plan
+
+**Step 1. Fact brief.** Written in docs/fact-brief.md with a source for every fact. Open: no social page for the directory is on record.
+
+**Step 2. Build system.** The build needed folders that only existed on one computer. Fixed: it now runs from this repo alone. Added check.py, check_old_urls.py, browser_check.py and keyword_plan.py. 1,161 old pages (2,322 addresses) checked, 0 would give a "not found" page.
+
+**Step 3. Keyword plan.** 8 main keywords plus one tab pricing 945 Texas town searches, United States. keywords/Directory-Keywords.xlsx has an ALL tab and a tab for each. 4,145 keywords, 2,182 with 10 or more searches that are not repeats. 805 have a page or a planned page, 1,377 are left out or saved for later with a reason, 0 unsorted. Source: the Dominion Keyword Tool, not Ubersuggest. Cost: about $1.94 of DataForSEO balance. Plan: docs/keyword-plan.md and docs/page-plan.md. **Waiting for Maurice's yes before any new page.**
+
+**Step 4. Positioning line.** "A free local business directory for all 50 states, where every listing is checked before it is posted and shows the date it was checked." Now in the search data on every page and in llms.txt.
+
+## Phase 2: Brand, layout and shared parts
+
+**Step 5. Brand system.** Navy and gold, self-hosted font. The automatic contrast test found no failures at desktop or phone size.
+
+**Step 6. Header, footer, routes.** Fixed: breadcrumbs added to every inner page, the featured page offer added to the footer, "Designed by Dominion Web Design Pro" added to the footer, and the logo lined up with the headline on phones. Not applicable: a phone number (none is published). Open: social icons, once the directory has a social page.
+
+## Phase 3: Pages
+
+**Step 7. Home.** Added four photo cards (auto repair, heating and air, flowers, places to eat) that open the list already filtered. New hero photo, because the old one was used twice on the page. Headline and title now match the main keyword.
+
+**Step 8 and 9. Services overview and service pages.** For a directory these are the sign-up pages. claim.html now targets "free business listing." The featured page got two photo sections. Prices and forms were not touched.
+
+**Step 10. Service areas.** The Texas page lists all 15 communities by region. Now targets "texas business directory."
+
+**Step 11. Town pages.** All 15 were thin. Each now has its own researched local section with sources, and help for owners. Highest overlap went from 18.9% to 13.2% (limit 15%).
+
+**Step 12. About, FAQ, guides.** None exist. An About page and four guides are in the page plan, waiting for a yes.
+
+**Step 13. Forms.** All three forms are the same, letter for letter, as before the run. Test sends (caught before leaving the test browser) carried the right form name and photos. Fixed: "Is this yours?" links now fill in the exact name, such as S & J Automotive.
+
+## Phase 4: Proof, media and search
+
+**Step 14. Proof.** No reviews or ratings shown, and the site says so. Both featured pages still say Maurice owns the business.
+
+**Step 15. Media.** Every image has a file, alt text and size. Every page has a hero and two or more photos. No photo repeats on a page. One nicer flower photo is suggested in docs/image-list.md.
+
+**Step 16. Search and AI search.** One set of search data per page: organization, page, breadcrumbs, questions, and each business with its own type (florist, plumber and so on). Added llms.txt. Page dates are now real: a page gets a new date only when its words change, and the sitemap uses the same date.
+
+## Phase 5: Checks
+
+**Step 17. Remnant sweep.** 0 banned phrases, 0 dashes in the copy, 0 leftover text.
+
+**Step 18. Screens and accessibility.** 25 pages at 2560, 1920, 1440, 1024, 768 and 390 wide: 150 page loads, 0 with sideways scrolling, broken images or errors. Accessibility test: 0 problems left (it found one, on the quote bar, now fixed).
+
+**Step 19. Function check.** Search, filters, all three forms, photo pop-ups, video, phone-tap tracking, language switch, Listen button and the phone menu all work in a test browser. Not tested: real delivery through Netlify, the translated text itself, and Google PageSpeed, since those need the live site.
+
+**Step 20. Final check.** An independent checker, who did not write the pages, checked the 15 town sections against their sources. It raised 26 claims. Each was corrected, softened, removed or given a better source, and the copy was rebuilt. The rewritten lines did not get a second independent check. The 75 listings' phone numbers were not read again tonight; they were checked earlier on December 27.
+
+- Pages: 25, none added
+- Checks: 0 errors, 0 warnings
+- Old addresses: 0 broken
+- Overlap: 9.7% to 13.2%
+- Next: Maurice reads docs/page-plan.md and says yes or no
+
+When Maurice says push: the drafts commit is marked [skip netlify] so it does not cost a deploy. Merge to main with a new commit that does not carry that mark, or the live site will not update.

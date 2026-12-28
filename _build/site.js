@@ -48,11 +48,12 @@
       });
       var q=w.length||c||t;if(!q&&!all){cards.forEach(function(x,i){x.hidden=i>11})}$("morep").hidden=!!(q||all);$("count").textContent=(!q&&!all?"Showing 12 of ":"")+n+(n===1?" business":" businesses");$("none").hidden=n>0;
     };
+    var ty=new URLSearchParams(location.search).get("type");if(ty)[].forEach.call($("c").options,function(o){if(o.value===ty||o.text===ty)o.selected=true});
     $("more").addEventListener("click",function(){all=true;run()});run();f.addEventListener("input",run);f.addEventListener("change",run);f.addEventListener("submit",function(e){e.preventDefault();run()});
   }
   /* "Is this yours?" links fill in the business name */
   var b=$("business"),v=new URLSearchParams(location.search).get("business");
-  if(b&&v){b.value=v.slice(0,80).replace(/[^a-z0-9-]/gi,"").split("-").map(function(s){return s.charAt(0).toUpperCase()+s.slice(1)}).join(" ");$("request").selectedIndex=1;$("form").scrollIntoView();}
+  if(b&&v){b.value=/[^a-z0-9-]/.test(v)?v.slice(0,80):v.slice(0,80).replace(/[^a-z0-9-]/gi,"").split("-").map(function(s){return s.charAt(0).toUpperCase()+s.slice(1)}).join(" ");$("request").selectedIndex=1;$("form").scrollIntoView();}
   if(b&&/ask=featured/.test(location.search)){$("request").selectedIndex=3;$("form").scrollIntoView();}
   /* Pictures on the sign-up form: check size and permission before sending */
   var fe=$("ferr");
