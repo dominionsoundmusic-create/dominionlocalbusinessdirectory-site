@@ -1,7 +1,7 @@
 # Every detail was read on the business's own website on CHECKED. Add a listing only after doing the same.
-CHECKED="December 27 and 28, 2026"
+CHECKED="December 27 to 29, 2026"
 TOWNS={"longview":"Longview","tyler":"Tyler","kilgore":"Kilgore","gilmer":"Gilmer","marshall":"Marshall","henderson":"Henderson","lindale":"Lindale","nacogdoches":"Nacogdoches","waco":"Waco","waxahachie":"Waxahachie","georgetown":"Georgetown","new-braunfels":"New Braunfels","katy":"Katy","missouri-city":"Missouri City","conroe":"Conroe"}
-FL={"davie":"Davie"}  # Florida places, all shown on /florida/
+FL={"davie":"Davie","boca-raton":"Boca Raton"}  # Florida places, all shown on /florida/
 WD="Monday to Friday, "
 L=[
 ("longview","Napps Cooling, Heating & Plumbing","Heating, Air and Plumbing","1003 West Cotton St.","75604","903-758-6482","Phones answered 24 hours a day","https://nappsac.com/","Air conditioning, heating and plumbing work for homes and businesses. The company says the Napps family has owned it since 1957."),
@@ -92,6 +92,7 @@ L=[
 ("davie","Davie Garage","Auto Repair","4301 SW 64th Avenue","33314","954-587-2310",WD+"8 AM to 5:30 PM","https://daviegarage.com/","Engines, brakes, air conditioning, steering and electrical repair, next to the rodeo grounds entrance. The shop says it has more than 50 years in South Florida."),
 ("davie","Field of Flowers","Florist","5101 S University Drive","33328","800-963-7374","Monday to Saturday, 9 AM to 7 PM. Sunday, 10 AM to 4 PM","https://www.fieldofflowers.com/","A flower market with its own delivery team, wedding flowers and workshops. It opened in Davie in 1990 and has a second store in Boca Raton."),
 ("davie","Weston Diner","Restaurant","4484 Weston Rd","33331","954-217-3090","Sunday and Monday, 7 AM to 2:30 PM. Tuesday and Wednesday, 7 AM to 8 PM. Thursday, 7 AM to 3 PM. Friday, 8 AM to 8 PM. Saturday, 7 AM to 5 PM","https://westondiner.com/","A family-owned diner with pancakes, omelets, burgers and sandwiches."),
+("boca-raton","Sasha.B.B.B Nail Studio","Nail Salon","8177 Glades Road, Suite 210","33434","954-547-7349","By appointment","https://sashabbb.com/","Russian manicures, hard gel on natural nails and pedicures in west Boca Raton. The website describes how the tools are sterilized. It also comes in Spanish, Russian and Portuguese."),
 ]
 K=("town","name","cat","street","zip","phone","hours","url","desc")
 LISTINGS=[dict(zip(K,x)) for x in L]
