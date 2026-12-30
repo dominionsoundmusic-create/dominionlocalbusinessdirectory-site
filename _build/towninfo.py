@@ -1,4 +1,4 @@
-# Local section for each community page. Every fact here was read on the source listed with it on December 27, 2026, except Plano, read on December 30.
+# Local section for each community page. Every fact here was read on the source listed with it on December 27, 2026, except Plano and The Woodlands, read on December 30.
 # (heading, paragraphs, help for owners, [(source name, url)])
 INFO={
 "longview":("What keeps Longview working",
@@ -71,6 +71,11 @@ INFO={
   "Oliver's Gourmet and Alex's Kitchen are both on Cartwright. Eating there is a simple way to help that effort along."],
  "Do you own a building on that corridor? The city set up a program that pays back part of the cost of fixing up a storefront. Ask City Hall if it is still open.",
  [("Community Impact on the corridor","https://communityimpact.com/sugar-land-missouri-city/development/missouri-city-leaders-promote-new-growth-while-fostering-investment-revitalization/"),("Community Impact on the storefront program","https://editions.communityimpact.com/view/891650926/19")]),
+"the-woodlands":("Nine villages in the pines",
+ ["The Woodlands opened on October 19, 1974, and its founder, George Mitchell, wanted at least 28 percent of the pine forest left standing. Shops are grouped in village centers among the trees, so look for the name of the village center, not just the street number.",
+  "There are nine villages. Eight are in Montgomery County, and Creekside Park is in Harris County. On Saturday mornings a farmers market runs at Grogan's Mill, the oldest village, starting at 9. It usually skips the Saturday between Christmas and New Year's Day."],
+ "The Small Business Development Center at The Woodlands, run by Sam Houston State University, gives free and private advice to owners in Montgomery County. The Woodlands Area Chamber of Commerce is at 9320 Lakeside Blvd., Building 2, Suite 200, and its phone is 281-367-5777.",
+ [("Visit The Woodlands, history","https://www.visitthewoodlands.com/about/history/"),("Visit The Woodlands, farmers market","https://www.visitthewoodlands.com/event/the-woodlands-farmers-market/2815/"),("Small Business Development Center","https://www.sbdc.uh.edu/sbdc/Sam_Houston_State_University_SBDC_at_The_Woodlands.asp"),("The Woodlands Area Chamber of Commerce","https://business.woodlandschamber.org/list/member/the-woodlands-area-chamber-of-commerce-8814")]),
 "plano":("Downtown on East 15th Street",
  ["Plano is a big, spread-out city north of Dallas, so look at the street before you set off. The old part is small enough to walk. It has red brick streets, and three of the businesses above are on East 15th: Jorg's Cafe Vienna, Ye Ole Butcher Shop and Bibliobar.",
   "The DART train stops beside Haggard Park in the middle of it. Next to the park is the Interurban Railway Museum, about the electric railway that once ran between Denison and Waco. The museum is free."],
