@@ -2,7 +2,7 @@
 
 > A free local business directory for all 50 states, where every listing is checked before it is posted and shows the date it was checked.
 
-Run by Maurice Johnson of Dominion Digital Group in East Texas. Businesses in all 50 states can join. The pages open now cover Texas (83 businesses in 15 communities) and Florida (7 businesses in Davie, Boca Raton and Miami), last checked December 27 to 30, 2026.
+Run by Maurice Johnson of Dominion Digital Group in East Texas. Businesses in all 50 states can join. The pages open now cover Texas (93 businesses in 16 communities) and Florida (7 businesses in Davie, Boca Raton and Miami), last checked December 27 to 30, 2026.
 
 ## How listings are checked
 Phone numbers, addresses and hours are read on each business's own website and dated. Nothing is copied from Google, Yelp or other directories. When an owner has no website, the details are confirmed with the owner. There are no star ratings or reviews, and a listing is not a recommendation.
@@ -37,6 +37,7 @@ There is no public phone number or street address. Use the form at https://domin
 - [Katy, Texas](https://dominionlocalbusinessdirectory.com/katy-tx/): The Katy Plumbing Company Heating & Air, Katy House of Flowers, Katy Flower Shop, KD's Florist & Gifts, Cinco Car Care, Dillon's Automotive
 - [Missouri City, Texas](https://dominionlocalbusinessdirectory.com/missouri-city-tx/): Collision Clinic, Goose Automotive, MO City Eatz, Oliver's Gourmet, Alex's Kitchen, Texas Biergarten, Brookstreet BBQ
 - [Conroe, Texas](https://dominionlocalbusinessdirectory.com/conroe-tx/): Danny's Automotive Services, D & N Economy Plumbing, Carter's Florist, Nursery & Landscaping, Montgomery Bakehouse, Pie in the Sky Pie Co.
+- [Plano, Texas](https://dominionlocalbusinessdirectory.com/plano-tx/): Cody & Sons Plumbing, Heating & Air, Sav-Mor Automotive, Tidwell Auto Service, CDdesigns Florist, Appletree Flowers, Jorg's Cafe Vienna, Ye Ole Butcher Shop, Sourdough Bread Deli, Bibliobar, Juego Studios
 - [Florida](https://dominionlocalbusinessdirectory.com/florida/): The Rapacke Law Group, P.A. in Davie, Joe Hillman Plumbers in Davie, Davie Garage in Davie, Field of Flowers in Davie, Weston Diner in Davie, Sasha.B.B.B Nail Studio in Boca Raton, Bang AutoGlass in Miami
 
 ## Featured pages

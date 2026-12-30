@@ -5,7 +5,7 @@
 },
 "claim.html": {
 "d": "2026-12-30",
-"h": "f1a1b055ff51"
+"h": "981dcc3f0742"
 },
 "conroe-tx/index.html": {
 "d": "2026-12-30",
@@ -17,11 +17,11 @@
 },
 "florida/index.html": {
 "d": "2026-12-30",
-"h": "1ff518dd0798"
+"h": "2c0f00def0ee"
 },
 "georgetown-tx/index.html": {
 "d": "2026-12-30",
-"h": "df681a25190a"
+"h": "9b7f0370d29e"
 },
 "gilmer-tx/index.html": {
 "d": "2026-12-30",
@@ -33,11 +33,11 @@
 },
 "how-we-check/index.html": {
 "d": "2026-12-30",
-"h": "7a04604aabd2"
+"h": "5d61bcbaa855"
 },
 "index.html": {
 "d": "2026-12-30",
-"h": "3285e21195f4"
+"h": "2534a1fce7a7"
 },
 "katy-tx/index.html": {
 "d": "2026-12-30",
@@ -97,15 +97,19 @@
 },
 "new-braunfels-tx/index.html": {
 "d": "2026-12-30",
-"h": "0e778d1842b8"
+"h": "c8bf83066e0e"
+},
+"plano-tx/index.html": {
+"d": "2026-12-30",
+"h": "6db75a5d2841"
 },
 "privacy/index.html": {
 "d": "2026-12-27",
 "h": "f770e487bd01"
 },
 "texas/index.html": {
-"d": "2026-12-28",
-"h": "c014a1dff82e"
+"d": "2026-12-30",
+"h": "1ba2d0d796e8"
 },
 "thanks/index.html": {
 "d": "2026-12-27",
@@ -117,10 +121,10 @@
 },
 "waco-tx/index.html": {
 "d": "2026-12-30",
-"h": "5cc7f5363782"
+"h": "1a8c8d41d1a0"
 },
 "waxahachie-tx/index.html": {
 "d": "2026-12-30",
-"h": "b733e4eb2dba"
+"h": "7d9e7d48fca6"
 }
 }

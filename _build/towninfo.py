@@ -1,4 +1,4 @@
-# Local section for each community page. Every fact here was read on the source listed with it on December 27, 2026.
+# Local section for each community page. Every fact here was read on the source listed with it on December 27, 2026, except Plano, read on December 30.
 # (heading, paragraphs, help for owners, [(source name, url)])
 INFO={
 "longview":("What keeps Longview working",
@@ -71,6 +71,11 @@ INFO={
   "Oliver's Gourmet and Alex's Kitchen are both on Cartwright. Eating there is a simple way to help that effort along."],
  "Do you own a building on that corridor? The city set up a program that pays back part of the cost of fixing up a storefront. Ask City Hall if it is still open.",
  [("Community Impact on the corridor","https://communityimpact.com/sugar-land-missouri-city/development/missouri-city-leaders-promote-new-growth-while-fostering-investment-revitalization/"),("Community Impact on the storefront program","https://editions.communityimpact.com/view/891650926/19")]),
+"plano":("Downtown on East 15th Street",
+ ["Plano is a big, spread-out city north of Dallas, so look at the street before you set off. The old part is small enough to walk. It has red brick streets, and three of the businesses above are on East 15th: Jorg's Cafe Vienna, Ye Ole Butcher Shop and Bibliobar.",
+  "The DART train stops beside Haggard Park in the middle of it. Next to the park is the Interurban Railway Museum, about the electric railway that once ran between Denison and Waco. The museum is free."],
+ "The Collin Small Business Development Center gives new and growing businesses free, private, one-on-one advice. The Plano Chamber of Commerce is at 5400 Independence Parkway, Suite 200, and its phone is 972-424-7547.",
+ [("Texas Time Travel, Plano","https://texastimetravel.com/cities/plano/"),("Visit Plano, downtown guide","https://www.visitplano.com/guide-to-the-downtown-plano-arts-district/"),("Interurban Railway Museum","https://interurbanrailwaymuseum.org"),("Collin Small Business Development Center","https://members.planochamber.org/list/member/collin-small-business-development-center-221"),("Plano Chamber of Commerce","https://www.planochamber.org/contact-us/")]),
 "conroe":("Lake days and factory shifts",
  ["Conroe is about 45 minutes north of Houston. Lake Conroe has 157 miles of shoreline, so plan for company on warm weekends.",
   "It is a factory town too. The Conroe Park North industrial park had more than 40 companies and 3,000 workers in 2023."],
