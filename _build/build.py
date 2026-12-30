@@ -99,10 +99,12 @@ def page(path,title,desc,h1,sub,hero,body,faqs=(),ld=(),cta=True,noindex=False,t
 <p>&copy; 2026 Dominion Local Business Directory. Designed by <a href="https://dominionwebdesignpro.com/">Dominion Web Design Pro</a></p></footer>
 <div id="google_translate_element" hidden></div><script src="/site.js" defer></script></body></html>'''
     f=os.path.join(R,path); os.makedirs(os.path.dirname(f),exist_ok=True); open(f,"w").write(out); return url
+cpu=lambda t:f"/listing/{BIZ['slug']}/nail-salon-near-{slug(t)}/"
 def card(b):
     ad=(b["street"]+", " if b["street"] else "")+PLACES[b["town"]]+", "+ST(b["town"])+(" "+b["zip"] if b["zip"] else "")
     tel=re.sub(r"\D","",b["phone"]); sl=slug(b["name"])
-    return f'''<article class="card" id="{sl}" data-t="{b["town"]}" data-c="{e(b["cat"])}"><h3 class="notranslate">{e(b["name"])}</h3><div><p class="cat">{e(b["cat"])}</p><p>{e(b["desc"])}</p><dl><dt>Where</dt><dd class="notranslate">{e(ad)}</dd>{f"<dt>Hours</dt><dd>{e(b['hours'])}</dd>" if b["hours"] else ""}</dl><p class="act"><a class="btn" href="tel:+1{tel}">Call {b["phone"]}</a><a class="btn ghost2" href="{b["url"]}" target="_blank" rel="noopener">Visit website</a></p><p class="fix"><a href="/claim.html?business={quote_plus(b["name"])}">Is this yours? Fix it or take it off</a></p></div></article>'''
+    near='<p>Driving in from: '+", ".join(f'<a href="{cpu(x["t"])}">{x["t"]}</a>' for x in CP)+'</p>' if b["name"]==BIZ["name"] else ""
+    return f'''<article class="card" id="{sl}" data-t="{b["town"]}" data-c="{e(b["cat"])}"><h3 class="notranslate">{e(b["name"])}</h3><div><p class="cat">{e(b["cat"])}</p><p>{e(b["desc"])}</p><dl><dt>Where</dt><dd class="notranslate">{e(ad)}</dd>{f"<dt>Hours</dt><dd>{e(b['hours'])}</dd>" if b["hours"] else ""}</dl>{near}<p class="act"><a class="btn" href="tel:+1{tel}">Call {b["phone"]}</a><a class="btn ghost2" href="{b["url"]}" target="_blank" rel="noopener">Visit website</a></p><p class="fix"><a href="/claim.html?business={quote_plus(b["name"])}">Is this yours? Fix it or take it off</a></p></div></article>'''
 KIND={"Auto Repair":"AutoRepair","Florist":"Florist","Plumbing":"Plumber","Heating, Air and Plumbing":"HVACBusiness","Restaurant":"Restaurant","Bakery":"Bakery","Jeweler":"JewelryStore","Law Firm":"LegalService","Nail Salon":"NailSalon"}
 def lb(b):
     a={"@type":"PostalAddress","addressLocality":PLACES[b["town"]],"addressRegion":ST(b["town"]),"addressCountry":"US"}
@@ -250,7 +252,6 @@ for P in PREMIUM:
     urls.append(page(f"listing/{s}/index.html",P["title"],P["desc"],P["name"],f'{e(P["tag"])}</p><p class="btns"><a class="btn" href="{P["site"]}" target="_blank" rel="noopener">{P["cta"]}</a><a class="btn" href="{P["cta2"][1]}">{P["cta2"][0]}</a>{c3}<a class="btn ghost" href="#form">Send a message</a></p><p class="socrow">{soc}',s+"-cover",body,P["faq"],ld,cta=False,top=top,crumb=[("Texas","/texas/"),(P["name"],"")]))
 # Town pages for one member (SEO add-on)
 for k,(f,a) in PH.items(): media(f if os.path.exists(f) else f"{R}/images/{k}.jpg",k,a)
-cpu=lambda t:f"/listing/{BIZ['slug']}/nail-salon-near-{slug(t)}/"
 for C in CP:
     t=C["t"]; tel=re.sub(r"\D","",BIZ["phone"]); b=next(x for x in LISTINGS if x["name"]==BIZ["name"])
     acts=f'<a class="btn" href="{BIZ["site"]}" target="_blank" rel="noopener">See times and book</a><a class="btn ghost" href="tel:+1{tel}">Call {BIZ["phone"]}</a>'
