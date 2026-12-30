@@ -7,6 +7,7 @@ from urllib.parse import quote_plus
 from towninfo import INFO
 from premium import PREMIUM,OWN,S as SOC
 from citypages import CP,PH,BIZ
+from glasspages import GP,GPH,GB,GCSS
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); S="https://dominionlocalbusinessdirectory.com"
 WDP=next((d for d in ("/home/claude/dominionwebdesignpro-site/dist/images/","/home/claude/dominionsoundmusic-create/dominionwebdesignpro-site/dist/images/") if os.path.isdir(d)),"")
 e=html.escape
@@ -63,7 +64,7 @@ def modified(path,*parts):
     if DATES.get(path,{}).get("h")!=h: DATES[path]={"h":h,"d":TODAY}
     return DATES[path]["d"]
 def nice(d): x=datetime.date.fromisoformat(d); return f"{x:%B} {x.day}, {x.year}"
-def page(path,title,desc,h1,sub,hero,body,faqs=(),ld=(),cta=True,noindex=False,top='',crumb=None):
+def page(path,title,desc,h1,sub,hero,body,faqs=(),ld=(),cta=True,noindex=False,top='',crumb=None,css=''):
     url=S+"/"+path.replace("index.html","")
     mod=modified(path,title,desc,h1,sub,body,*[q+a for q,a in faqs])
     lds=[ORG,SITE,{"@type":"WebPage","@id":url,"url":url,"name":title,"description":desc,"isPartOf":{"@id":S+"/#site"},"about":{"@id":S+"/#org"},"primaryImageOfPage":f"{S}/images/{hero}.jpg","dateModified":mod,"inLanguage":"en-US"}]+[{k:v for k,v in x.items() if k!="@context"} for x in ld]
@@ -82,7 +83,7 @@ def page(path,title,desc,h1,sub,hero,body,faqs=(),ld=(),cta=True,noindex=False,t
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{S}/images/{hero}.jpg"><meta property="og:image:width" content="{DIM[hero][0]}"><meta property="og:image:height" content="{DIM[hero][1]}"><meta property="og:image:alt" content="{e(ALT[hero])}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-var.woff2" crossorigin><link rel="preload" as="image" imagesrcset="{srcset(hero)}" imagesizes="100vw" fetchpriority="high">
-<style>{CSS}</style><script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":lds},ensure_ascii=False).replace("</","<"+chr(92)+"/")}</script>
+<style>{CSS}{css}</style><script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":lds},ensure_ascii=False).replace("</","<"+chr(92)+"/")}</script>
 {GA}</head><body><a class="skip" href="#main">Skip to the page</a>
 <aside class="quote notranslate" translate="no" aria-label="Saying"><p>&ldquo;I believe the unbelievable, I receive the impossible, because it&rsquo;s doable.&rdquo; <b>&mdash; Jesse Duplantis</b></p></aside>
 <header><a href="/" class="logo notranslate" aria-label="Dominion Local Business Directory home"><img src="/images/dominion-logo.svg" alt="Dominion Local Business Directory" width="370" height="64"></a>
@@ -100,11 +101,13 @@ def page(path,title,desc,h1,sub,hero,body,faqs=(),ld=(),cta=True,noindex=False,t
 <div id="google_translate_element" hidden></div><script src="/site.js" defer></script></body></html>'''
     f=os.path.join(R,path); os.makedirs(os.path.dirname(f),exist_ok=True); open(f,"w").write(out); return url
 cpu=lambda t:f"/listing/{BIZ['slug']}/nail-salon-near-{slug(t)}/"
+gpu=lambda t:f"/listing/{GB['slug']}/windshield-replacement-{slug(t)}/"
 def card(b):
     ad=(b["street"]+", " if b["street"] else "")+PLACES[b["town"]]+", "+ST(b["town"])+(" "+b["zip"] if b["zip"] else "")
     tel=re.sub(r"\D","",b["phone"]); sl=slug(b["name"])
     call=f'<a class="btn" href="tel:+1{tel}">Call {b["phone"]}</a>' if tel else ""
     near='<p>Driving in from: '+", ".join(f'<a href="{cpu(x["t"])}">{x["t"]}</a>' for x in CP)+'</p>' if b["name"]==BIZ["name"] else ""
+    if b["name"]==GB["name"]: near='<p>Town pages: '+", ".join(f'<a href="{gpu(x["t"])}">{x["t"]}</a>' for x in GP)+'</p>'
     return f'''<article class="card" id="{sl}" data-t="{b["town"]}" data-c="{e(b["cat"])}"><h3 class="notranslate">{e(b["name"])}</h3><div><p class="cat">{e(b["cat"])}</p><p>{e(b["desc"])}</p><dl><dt>Where</dt><dd class="notranslate">{e(ad)}</dd>{f"<dt>Hours</dt><dd>{e(b['hours'])}</dd>" if b["hours"] else ""}</dl>{near}<p class="act">{call}<a class="btn ghost2" href="{b["url"]}" target="_blank" rel="noopener">Visit website</a></p><p class="fix"><a href="/claim.html?business={quote_plus(b["name"])}">Is this yours? Fix it or take it off</a></p></div></article>'''
 KIND={"Auto Repair":"AutoRepair","Florist":"Florist","Plumbing":"Plumber","Heating, Air and Plumbing":"HVACBusiness","Restaurant":"Restaurant","Bakery":"Bakery","Jeweler":"JewelryStore","Law Firm":"LegalService","Nail Salon":"NailSalon","Auto Glass":"AutoRepair","Bookstore":"BookStore"}
 def lb(b):
@@ -263,6 +266,17 @@ for C in CP:
 '''+two(i1,h1,p1)+f'<section class="navy"><h2>{h2}</h2>{p2}<p class="btns">{acts}</p></section>'+two(i3,h3,p3,True)+f'<section><h2>Other towns nearby</h2><ul>{more}</ul><p><a href="{BIZ["card"]}">See the studio\'s free listing</a></p><p>Prices, services and cleaning steps were read on the studio\'s own website on December 29, 2026. Prices can change, so check when you book. The hand and salon photos here are stand-ins, not the studio\'s own work.</p></section>'
     ld=lb(b); ld["areaServed"]={"@type":"City","name":t+", Florida"}
     urls.append(page(cpu(t)[1:]+"index.html",C["title"],C["desc"],C["h1"],f'{C["sub"]}</p><p class="btns">{acts}',C["hero"],body,C["f"],[ld],cta=False,crumb=[("Florida","/florida/"),("Nail salon near "+t,"")]))
+# Town pages for Bang AutoGlass, in their own website colors
+for k,(f,a) in GPH.items(): media(f if f and os.path.exists(f) else f"{R}/images/{k}.jpg",k,a)
+for C in GP:
+    t=C["t"]; tel=C["phone"].replace("-",""); b=next(x for x in LISTINGS if x["name"]==GB["name"])
+    acts=f'<a class="btn" href="tel:+1{tel}">Call {C["phone"]}</a><a class="btn ghost" href="{C["url"]}" target="_blank" rel="noopener">Visit their website</a>'
+    (h1,p1,i1),(h2,p2,_),(h3,p3,i3)=C["s"]
+    more="".join(f'<li><a href="{gpu(x["t"])}">{x["t"]}</a></li>' for x in GP if x is not C)
+    body=f'''<section class="factrow"><dl><div><dt>Company</dt><dd class="notranslate">{GB["name"]}</dd></div><div><dt>Where they work</dt><dd>At your home or work in {t}</dd></div><div><dt>Installs</dt><dd>Monday to Saturday, 8 AM to 6 PM</dd></div><div><dt>Phone</dt><dd>Answered day and night, in English and Spanish</dd></div></dl></section>
+'''+two(i1,h1,p1)+f'<section class="navy"><h2>{h2}</h2>{p2}<p class="btns">{acts}</p></section>'+two(i3,h3,p3,True)+f'<section><h2>Other Florida towns</h2><ul>{more}</ul><p><a href="{GB["card"]}">See the free listing for {GB["name"]}</a></p><p>These details came from {GB["name"]} and its website on December 30, 2026. Times and road work can change, so check when you call. The photo of the black van came from {GB["name"]}. The other photos are stand-ins.</p></section>'
+    ld=lb(b); ld["telephone"]="+1-"+C["phone"]; ld["url"]=C["url"]; ld["logo"]=S+"/images/bang-autoglass-logo.png"; ld["areaServed"]={"@type":"City","name":t+", Florida"}; del ld["address"]
+    urls.append(page(gpu(t)[1:]+"index.html",C["title"],C["desc"],C["h1"],f'{C["sub"]}</p><p class="btns">{acts}',C["hero"],body,C["f"],[ld],cta=False,crumb=[("Florida","/florida/"),("Auto glass in "+t,"")],css=re.sub(r"\s*\n\s*","",GCSS),top='<div class="idrow"><img src="/images/bang-autoglass-logo.png" alt="Bang AutoGlass logo" width="116" height="116"></div>'))
 page("thanks/index.html","Thank You | Dominion Local Business Directory","Your form was sent.","Thank you. We got it.","A person will read your form and write back to you by email within two business days.","shop-lights",'<section><h2>While you wait</h2><p><a href="/#listings">See who is on the list</a></p></section>',cta=False,noindex=True)
 page("404.html","Page Not Found | Dominion Local Business Directory","That page is not here.","That page is not here","It may have been taken down when we rebuilt the directory.","pines-road",'<section><h2>Try one of these</h2><p><a href="/">Go to the directory</a> or <a href="/claim.html">add your business</a>.</p></section>',cta=False,noindex=True)
 pd=lambda u:DATES[(u[len(S)+1:] or "")+("" if u.endswith(".html") else "index.html")]["d"]
