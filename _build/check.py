@@ -79,7 +79,7 @@ for f,n in forms.items():
     for x in ('data-netlify="true"',f'name="form-name" value="{n}"'): 
         if x not in s: E.append(f"{f}: form {n} lacks {x}")
 def sh(t): w=re.findall(r"[a-z0-9']+",t.lower()); return {tuple(w[i:i+5]) for i in range(len(w)-4)}
-tw={r:sh(x) for r,x in TXT.items() if re.match(r"[a-z-]+-tx/",r)}
+tw={r:sh(x) for r,x in TXT.items() if re.match(r"[a-z-]+-tx/|listing/.+/.+-near-",r)}
 ov=sorted(((len(a&b)/len(a|b),x,y) for (x,a),(y,b) in itertools.combinations(tw.items(),2)),reverse=True)
 if ov[0][0]>=.15: E.append(f"community pages overlap {ov[0][0]:.1%}: {ov[0][1]} and {ov[0][2]}")
 print(len(pages),"pages,",len(E),"errors,",len(W),"warnings")

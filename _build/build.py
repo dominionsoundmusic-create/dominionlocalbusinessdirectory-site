@@ -6,6 +6,7 @@ from listings import *
 from urllib.parse import quote_plus
 from towninfo import INFO
 from premium import PREMIUM,OWN,S as SOC
+from citypages import CP,PH,BIZ
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); S="https://dominionlocalbusinessdirectory.com"
 WDP=next((d for d in ("/home/claude/dominionwebdesignpro-site/dist/images/","/home/claude/dominionsoundmusic-create/dominionwebdesignpro-site/dist/images/") if os.path.isdir(d)),"")
 e=html.escape
@@ -247,6 +248,18 @@ for P in PREMIUM:
 <dialog id="big"><button type="button" class="btn" id="bigx">Close</button><img alt=""></dialog>'''
     ld=[{"@context":"https://schema.org","@type":P["type"],"name":P["name"],"url":P["site"],"description":P["short"],"image":[f"{S}/images/{s}-{gk}{i:02}.jpg" for i in (1,2,3)],"logo":S+P["logou"],"address":{"@type":"PostalAddress","addressLocality":P["town"],"addressRegion":"TX","addressCountry":"US"},"sameAs":[u for _,_,u in P["social"]]}]
     urls.append(page(f"listing/{s}/index.html",P["title"],P["desc"],P["name"],f'{e(P["tag"])}</p><p class="btns"><a class="btn" href="{P["site"]}" target="_blank" rel="noopener">{P["cta"]}</a><a class="btn" href="{P["cta2"][1]}">{P["cta2"][0]}</a>{c3}<a class="btn ghost" href="#form">Send a message</a></p><p class="socrow">{soc}',s+"-cover",body,P["faq"],ld,cta=False,top=top,crumb=[("Texas","/texas/"),(P["name"],"")]))
+# Town pages for one member (SEO add-on)
+for k,(f,a) in PH.items(): media(f if os.path.exists(f) else f"{R}/images/{k}.jpg",k,a)
+cpu=lambda t:f"/listing/{BIZ['slug']}/nail-salon-near-{slug(t)}/"
+for C in CP:
+    t=C["t"]; tel=re.sub(r"\D","",BIZ["phone"]); b=next(x for x in LISTINGS if x["name"]==BIZ["name"])
+    acts=f'<a class="btn" href="{BIZ["site"]}" target="_blank" rel="noopener">See times and book</a><a class="btn ghost" href="tel:+1{tel}">Call {BIZ["phone"]}</a>'
+    (h1,p1,i1),(h2,p2,_),(h3,p3,i3)=C["s"]
+    more="".join(f'<li><a href="{cpu(x["t"])}">Coming from {x["t"]}</a></li>' for x in CP if x is not C)
+    body=f'''<section class="factrow"><dl><div><dt>Studio</dt><dd class="notranslate">{BIZ["name"]}</dd></div><div><dt>Where it is</dt><dd class="notranslate">{BIZ["street"]}, {BIZ["city"]}, FL {BIZ["zip"]}</dd></div><div><dt>From {t} City Hall</dt><dd>{C["miles"]}</dd></div><div><dt>Visits</dt><dd>By appointment</dd></div></dl></section>
+'''+two(i1,h1,p1)+f'<section class="navy"><h2>{h2}</h2>{p2}<p class="btns">{acts}</p></section>'+two(i3,h3,p3,True)+f'<section><h2>Other towns nearby</h2><ul>{more}</ul><p><a href="{BIZ["card"]}">See the studio\'s free listing</a></p><p>Prices, services and cleaning steps were read on the studio\'s own website on December 29, 2026. Prices can change, so check when you book. The hand and salon photos here are stand-ins, not the studio\'s own work.</p></section>'
+    ld=lb(b); ld["areaServed"]={"@type":"City","name":t+", Florida"}
+    urls.append(page(cpu(t)[1:]+"index.html",C["title"],C["desc"],C["h1"],f'{C["sub"]}</p><p class="btns">{acts}',C["hero"],body,C["f"],[ld],cta=False,crumb=[("Florida","/florida/"),("Nail salon near "+t,"")]))
 page("thanks/index.html","Thank You | Dominion Local Business Directory","Your form was sent.","Thank you. We got it.","A person will read your form and write back to you by email within two business days.","shop-lights",'<section><h2>While you wait</h2><p><a href="/#listings">See who is on the list</a></p></section>',cta=False,noindex=True)
 page("404.html","Page Not Found | Dominion Local Business Directory","That page is not here.","That page is not here","It may have been taken down when we rebuilt the directory.","pines-road",'<section><h2>Try one of these</h2><p><a href="/">Go to the directory</a> or <a href="/claim.html">add your business</a>.</p></section>',cta=False,noindex=True)
 pd=lambda u:DATES[(u[len(S)+1:] or "")+("" if u.endswith(".html") else "index.html")]["d"]
