@@ -47,3 +47,5 @@ body{top:0!important}.skiptranslate iframe{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 ul+p,ol+p{margin-top:16px}
+
+.navy .plans .plan.gp{background:var(--gold);color:#0b1426}.navy .plans .plan.gp h3{color:#0b1426}

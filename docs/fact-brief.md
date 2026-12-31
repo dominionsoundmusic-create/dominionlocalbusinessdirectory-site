@@ -9,7 +9,7 @@ Everything the site may say, and where it comes from. If it is not here or on a 
 | Open to businesses in all 50 states. Texas is built out first | Maurice, Dec 27 |
 | 75 real businesses in 15 Texas communities, read on their own websites Dec 27, 2026 | _build/listings.py |
 | Free listing: $0, stays free. Name, town, phone, website, hours, short description, logo, one photo | Maurice, Dec 27 |
-| Featured page: $19 a month or $149 a year. First ten free for three months, no card | Maurice, Dec 27 |
+| Premium listing: $29 a month or $290 a year (Maurice, Dec 30). First ten sign-ups: free three months, then $19 a month or $149 a year, no card | Maurice, Dec 27 and 30 |
 | Two-year price of $269: given only if someone asks, not on the site | Maurice, Dec 27 |
 | Featured now: Dominion Tee Co and Dominion Book Co, both owned by Maurice and marked that way | Maurice, _build/premium.py |
 | Free website sample for anyone who ticks the box | Maurice, Dec 27 |
