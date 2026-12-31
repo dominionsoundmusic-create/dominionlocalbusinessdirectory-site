@@ -65,7 +65,7 @@ def modified(path,*parts):
     if DATES.get(path,{}).get("h")!=h: DATES[path]={"h":h,"d":TODAY}
     return DATES[path]["d"]
 def nice(d): x=datetime.date.fromisoformat(d); return f"{x:%B} {x.day}, {x.year}"
-PREM='<p><b>Want more than a listing?</b> For $29 a month you get your own page with photos and a video, a website checkup and new search pages. <a href="/featured/">See everything in the premium listing</a>.</p>'
+PREM='<p><b>Want more than a listing?</b> <a href="/featured/">See the $29 premium listing</a>.</p>'
 def page(path,title,desc,h1,sub,hero,body,faqs=(),ld=(),cta=True,noindex=False,top='',crumb=None,css=''):
     # every town and state page, old or new, shows the premium offer in its "Own a business" box
     if path=="texas/index.html" or "<h2>Own a business in " in body:
