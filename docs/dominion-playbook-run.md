@@ -102,3 +102,6 @@ When Maurice says push: the drafts commit is marked [skip netlify] so it does no
 - Malaprop's shows two Sunday closing times (4 and 6), so the listing says to call.
 - 174 listings, 52 pages. Checks: 0 errors, highest overlap 14.6%, 312 page loads with no problems, 0 old addresses broken.
 - Public emails shown on their sites: Fallon's support@fallonsflowers.com; Raleigh Plumbing info@raleighplumbing.com; Chapel Hill Tire info@chapelhilltire.com; Malaprop's info@malaprops.com; Blue Bicycle info@bluebicyclebooks.com; Monument Cafe monument1995@gmail.com.
+- Pushed live Dec 31 about 10:10 AM with Maurice's yes: both Carolina pages, the new listing in Georgetown and the welcome video offer. Checked on the live site.
+- Free-listing note emailed Dec 31 from maurice@dominionwebdesignpro.com, about 10:11 to 10:14 AM, with his yes: Fallon's, Raleigh Plumbing, Malaprop's (automatic reply came back), Blue Bicycle Books, Monument Cafe. Chapel Hill Tire BOUNCED (info@ address rejected); do not resend there.
+- Mark's directory answer updated Dec 31 (Carolinas, welcome video). Still to do: the two Stripe product descriptions.
