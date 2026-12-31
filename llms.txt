@@ -2,7 +2,7 @@
 
 > A free local business directory for all 50 states, where every listing is checked before it is posted and shows the date it was checked.
 
-Run by Maurice Johnson of Dominion Digital Group in East Texas. Businesses in all 50 states can join. The pages open now cover Texas (112 businesses in 18 communities), Florida (7 businesses in Davie, Boca Raton and Miami), Arizona (16 businesses in Phoenix, Tucson and Yuma), Georgia (6 businesses in Atlanta, Decatur and Marietta) and Utah (10 businesses from Salt Lake City to Provo), last checked December 27 to 30, 2026.
+Run by Maurice Johnson of Dominion Digital Group in East Texas. Businesses in all 50 states can join. The pages open now cover Texas (123 businesses in 19 communities), Florida (7 businesses in Davie, Boca Raton and Miami), Arizona (16 businesses in Phoenix, Tucson and Yuma), Georgia (6 businesses in Atlanta, Decatur and Marietta) and Utah (10 businesses from Salt Lake City to Provo), last checked December 27 to 30, 2026.
 
 ## How listings are checked
 Phone numbers, addresses and hours are read on each business's own website and dated. Nothing is copied from Google, Yelp or other directories. When an owner has no website, the details are confirmed with the owner. There are no star ratings or reviews, and a listing is not a recommendation.
@@ -26,6 +26,7 @@ There is no public phone number or street address. Use the form at https://domin
 - [Tyler, Texas](https://dominionlocalbusinessdirectory.com/tyler-tx/): S & J Automotive, Hughes Automotive, Atlas Automotive, Repco Pest Control, Stanley's Famous Pit BBQ
 - [Kilgore, Texas](https://dominionlocalbusinessdirectory.com/kilgore-tx/): Grace Woodwork, Kilgore Tire & Auto Care, Kilgore Automotive, Bloomtown Flowers & Gifts, The Back Porch
 - [Gilmer, Texas](https://dominionlocalbusinessdirectory.com/gilmer-tx/): Gilmer Discount Tire & Brake, K & G Plumbing, Simply Beautiful Floral Company, Gilmer Flowers & Gardens, Rowdy Creek Ranch Vineyards
+- [Big Sandy, Texas](https://dominionlocalbusinessdirectory.com/big-sandy-tx/): Garland's Indoor Comfort, Hewitt's Farm Supply, Circle M Crawfish, Chosen 1 Electric, K&D Woodwork, The Spotted Sparrow, Calhoun's Gym, Dominion Web Design Pro, Dominion AI Agency, Kid Story Books, Dominion Hard Money
 - [Marshall, Texas](https://dominionlocalbusinessdirectory.com/marshall-tx/): Keith Air Conditioning & Heating, All Elements Heating & Air, Rainbow Floral, Marshall Floral Co., The Blue Frog
 - [Henderson, Texas](https://dominionlocalbusinessdirectory.com/henderson-tx/): Rayford Florist & Gifts, All Pro Automotive, Orta's Restaurant, RES Air Conditioning, Simmons Air Conditioning
 - [Lindale, Texas](https://dominionlocalbusinessdirectory.com/lindale-tx/): Lindale Floral Shop, The File and Hammer, Fresh Start A/C & Plumbing, Brisket Love Barbecue & Icehouse, Texas Music City Grill & Smokehouse

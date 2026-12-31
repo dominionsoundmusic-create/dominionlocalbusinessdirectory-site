@@ -1,4 +1,4 @@
-# Local section for each community page. Every fact here was read on the source listed with it on December 27, 2026, except Plano, The Woodlands and Houston, read on December 30.
+# Local section for each community page. Every fact here was read on the source listed with it on December 27, 2026, except Plano, The Woodlands, Houston and Big Sandy, read on December 30.
 # (heading, paragraphs, help for owners, [(source name, url)])
 INFO={
 "longview":("What keeps Longview working",
@@ -21,6 +21,11 @@ INFO={
   "The East Texas Yamboree began in 1935, when a ban on moving the crop was lifted. The Texas Historical Commission's travel site says about 100,000 people now come each October. If you need a florist or a tire shop that week, call early and ask about parking."],
  "The Gilmer Area Chamber of Commerce brings local owners together to promote trade, tourism and charity work across Upshur County.",
  [("City of Gilmer, Downtown","https://www.gilmer-tx.com/destinations/downtown"),("Texas Time Travel, Gilmer","https://texastimetravel.com/cities/gilmer/"),("Travel Texas on the chamber","https://www.traveltexas.com/cities/gilmer/events")]),
+"big-sandy":("Where Highway 80 meets Highway 155",
+ ["Big Sandy is a small town in Upshur County, about 14 miles southwest of Gilmer. It got its start soon after the Civil War. In the late 1970s two residents, Jerry Gentry and Annie Potter, began a mail-order business from their home here and named it Annie's Attic.",
+  "The town still gets together through the year. The chamber lists an Easter egg hunt, a Fourth of July parade, a fall festival and a Christmas parade."],
+ "The Big Sandy Chamber of Commerce usually meets at noon on the second Monday of the month, together with the Rotary club, at 205 E. Broadway Street. To ask about joining, call 903-636-4343.",
+ [("City of Big Sandy, Chamber of Commerce","https://www.bigsandytx.gov/page/Chamber-of-Commerce"),("Wikipedia, Big Sandy, Texas","https://en.wikipedia.org/wiki/Big_Sandy,_Texas")]),
 "marshall":("A courthouse covered in lights",
  ["Marshall is the seat of Harrison County. Each Christmas the old courthouse is lit with white bulbs for the Wonderland of Lights, a festival that started in 1987 and fills downtown with visitors.",
   "The rest of the year, the city's Main Street program works on keeping the old buildings in use. Two of the businesses on this page are part of that downtown, on the same block of Washington Avenue."],
