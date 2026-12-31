@@ -18,6 +18,7 @@ for p in pages:
     vis=html.unescape(re.sub(r"<[^>]+>"," ",re.sub(r"<(script|style).*?</\1>","",main,flags=re.S))); vis=re.sub(r"\s+"," ",vis)
     TXT[r]=vis
     t=html.unescape(re.search(r"<title>(.*?)</title>",s).group(1)); d=html.unescape(re.search(r'name="description" content="(.*?)"',s).group(1))
+    if (re.search(r"-tx/index.html$",r) or r.split("/")[0] in ("texas","florida","arizona","georgia","utah") or "Own a business in" in main and r.count("/")==1) and "Want more than a listing?" not in main: E.append(f"{r}: premium offer missing")
     if t in T: E.append(f"{r}: same title as {T[t]}")
     if d in D: E.append(f"{r}: same description as {D[d]}")
     T[t]=r; D[d]=r

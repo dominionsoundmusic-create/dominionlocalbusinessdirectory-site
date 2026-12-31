@@ -65,7 +65,11 @@ def modified(path,*parts):
     if DATES.get(path,{}).get("h")!=h: DATES[path]={"h":h,"d":TODAY}
     return DATES[path]["d"]
 def nice(d): x=datetime.date.fromisoformat(d); return f"{x:%B} {x.day}, {x.year}"
+PREM='<p><b>Want more than a listing?</b> For $29 a month you get your own page with photos and a video, a website checkup and new search pages. <a href="/featured/">See everything in the premium listing</a>.</p>'
 def page(path,title,desc,h1,sub,hero,body,faqs=(),ld=(),cta=True,noindex=False,top='',crumb=None,css=''):
+    # every town and state page, old or new, shows the premium offer in its "Own a business" box
+    if path=="texas/index.html" or "<h2>Own a business in " in body:
+        body=re.sub(r'(<h2>(?:Own a business in |Your town is not here yet).*?)(<p><a class="btn" href="/claim\.html">)',lambda m:m.group(1)+PREM+m.group(2),body,count=1,flags=re.S)
     url=S+"/"+path.replace("index.html","")
     mod=modified(path,title,desc,h1,sub,body,*[q+a for q,a in faqs])
     lds=[ORG,SITE,{"@type":"WebPage","@id":url,"url":url,"name":title,"description":desc,"isPartOf":{"@id":S+"/#site"},"about":{"@id":S+"/#org"},"primaryImageOfPage":f"{S}/images/{hero}.jpg","dateModified":mod,"inLanguage":"en-US"}]+[{k:v for k,v in x.items() if k!="@context"} for x in ld]
