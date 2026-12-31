@@ -1,4 +1,4 @@
-# Local section for each community page. Every fact here was read on the source listed with it on December 27, 2026, except Plano and The Woodlands, read on December 30.
+# Local section for each community page. Every fact here was read on the source listed with it on December 27, 2026, except Plano, The Woodlands and Houston, read on December 30.
 # (heading, paragraphs, help for owners, [(source name, url)])
 INFO={
 "longview":("What keeps Longview working",
@@ -71,6 +71,11 @@ INFO={
   "Oliver's Gourmet and Alex's Kitchen are both on Cartwright. Eating there is a simple way to help that effort along."],
  "Do you own a building on that corridor? The city set up a program that pays back part of the cost of fixing up a storefront. Ask City Hall if it is still open.",
  [("Community Impact on the corridor","https://communityimpact.com/sugar-land-missouri-city/development/missouri-city-leaders-promote-new-growth-while-fostering-investment-revitalization/"),("Community Impact on the storefront program","https://editions.communityimpact.com/view/891650926/19")]),
+"houston":("A city of neighborhoods",
+ ["Houston is made up of many neighborhoods, each with its own history. The Heights, northwest of downtown, was the city's first suburb, and its oldest parts go back to the late 1800s. Rice Village is a shopping area made for walking, close to Rice University.",
+  "The businesses above are spread out. The Breakfast Klub is in Midtown, Appagentix is on Allen Parkway, and Panaderia Del Sol is in the southeast part of the city. Check the ZIP code before you plan two stops for one afternoon."],
+ "The city's Office of Business Opportunity is at 611 Walker Street, and its phone is 832-393-0600. Its Solutions Center takes walk-ins and explains city, county, state and federal rules for a business. Owners who qualify can also ask a volunteer lawyer questions for free.",
+ [("Visit Houston on the neighborhoods","https://lgbtq.visithoustontexas.com/plan-your-vacation/neighborhoods/"),("City of Houston Solutions Center","https://houstontx.gov/obo/solutionscenter/small-business-services"),("City of Houston, free legal help","https://houstontx.gov/obo/free-legal-assistance")]),
 "the-woodlands":("Nine villages in the pines",
  ["The Woodlands opened on October 19, 1974, and its founder, George Mitchell, wanted at least 28 percent of the pine forest left standing. Shops are grouped in village centers among the trees, so look for the name of the village center, not just the street number.",
   "There are nine villages. Eight are in Montgomery County, and Creekside Park is in Harris County. On Saturday mornings a farmers market runs at Grogan's Mill, the oldest village, starting at 9. It usually skips the Saturday between Christmas and New Year's Day."],
