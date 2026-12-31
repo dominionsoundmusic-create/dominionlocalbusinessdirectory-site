@@ -94,3 +94,11 @@ When Maurice says push: the drafts commit is marked [skip netlify] so it does no
 - Correction: Plano, and the other pages above marked drafts only on December 30, are live.
 - December 31, 2026: Round 2 started. /longview-tx/plumbers/ drafted after Maurice said to build it (_build/trades.py): five plumbers, each website read again that day, plus City of Longview and state plumbing board facts. License numbers are as shown on each website, not checked. Maurice said push on December 31. Ready to go next: places to eat in Missouri City (five checked).
 - December 31, 2026: Maurice asked to add a welcome video to the $29 premium listing. Drafted: about 30 seconds, made by us from the owner's photos with an AI voice, owner approves it first and keeps a copy. On /featured/, the two-choices box, home page, About page, sign-up form and llms.txt. On drafts only until he says push. After the push: update Mark's directory answer and the two Stripe product descriptions.
+
+## Dec 31, 2026: North Carolina, South Carolina, Georgetown
+- Opened /north-carolina/ (7 businesses, 5 towns) and /south-carolina/ (5 businesses, 4 cities). Each business was read on its own website Dec 31.
+- Georgetown: added Monument Cafe, so it now has five places to eat and is ready for a Round 2 page.
+- Left out: Goolsbee Tire, Tyler (website down); Gordon the Plumber, New Braunfels (web address we tried is for sale); Plunger Pros, New Braunfels (site did not load); Kay-Tee Florist, Katy, Shogry Automotive, Tyler, and Tiger Lily Florist, Charleston (sites refused our browser or showed a human check).
+- Malaprop's shows two Sunday closing times (4 and 6), so the listing says to call.
+- 174 listings, 52 pages. Checks: 0 errors, highest overlap 14.6%, 312 page loads with no problems, 0 old addresses broken.
+- Public emails shown on their sites: Fallon's support@fallonsflowers.com; Raleigh Plumbing info@raleighplumbing.com; Chapel Hill Tire info@chapelhilltire.com; Malaprop's info@malaprops.com; Blue Bicycle info@bluebicyclebooks.com; Monument Cafe monument1995@gmail.com.
