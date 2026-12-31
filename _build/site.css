@@ -50,3 +50,6 @@ ul+p,ol+p{margin-top:16px}
 
 .navy .plans .plan.gp{background:var(--gold);color:#0b1426}.navy .plans .plan.gp h3{color:#0b1426}
 #pay .btn{background:var(--deep);color:#fff;border-color:var(--deep);font-size:20px;padding:16px 26px}.plan .btn+.btn{margin-left:8px}
+
+p+.what{margin-top:22px}
+@media(min-width:721px){.what.q{grid-template-columns:1fr 1fr}}

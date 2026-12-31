@@ -40,6 +40,9 @@
 /services/*  /  301
 /states/*  /  301
 /sitemap-index.xml  /sitemap.xml  301
+/guides  /  302
+/guides/  /  302
+/about.html  /about/  301
 /_build/*  /404.html  404!
 /docs/*  /404.html  404!
 /keywords/*  /404.html  404!

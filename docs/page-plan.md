@@ -10,7 +10,7 @@ They search for the trade and the town. "Florist Katy TX" gets 3,600 searches a 
 
 Business owners search too. "How do I list my business on Google" gets 1,600 a month. Those are the people we want to sign up.
 
-## Round 1: five pages we can write now
+## Round 1: five pages we can write now (built December 31, 2026)
 
 No new listings needed.
 
