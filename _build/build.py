@@ -8,7 +8,8 @@ from towninfo import INFO
 from premium import PREMIUM,OWN,S as SOC
 from citypages import CP,PH,BIZ
 from glasspages import GP,GPH,GB,GCSS
-from guides import G as GUIDES,CSS as GDCSS,pages as guidepages,cards as guidecards
+from guides import G as GUIDES,CSS as GDCSS,pages as guidepages,cards as guidecards,a as glink
+from trades import T as TRADES,body as tradebody,FAQ as TFAQ
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); S="https://dominionlocalbusinessdirectory.com"
 WDP=next((d for d in ("/home/claude/dominionwebdesignpro-site/dist/images/","/home/claude/dominionsoundmusic-create/dominionwebdesignpro-site/dist/images/") if os.path.isdir(d)),"")
 e=html.escape
@@ -178,6 +179,7 @@ INTRO={"longview":("Businesses in Longview, Texas","Plumbers, a florist, a tree 
 SEC={"longview":"owner-laptop","big-sandy":"owner-laptop","tyler":"oak-pasture","kilgore":"shop-window","gilmer":"pines-road","marshall":"owner-laptop","henderson":"shop-shelves","lindale":"owner-laptop","nacogdoches":"pines-road","waco":"coffee-counter","waxahachie":"shop-counter","georgetown":"coffee-counter","new-braunfels":"shop-window","houston":"kitchen-line","katy":"shop-shelves","missouri-city":"owner-laptop","conroe":"shop-counter","the-woodlands":"shop-window","plano":"shop-shelves"}; SEC2={"longview":"pines-road","big-sandy":"pines-road","tyler":"shop-window","kilgore":"oak-pasture","gilmer":"shop-window","marshall":"oak-pasture","henderson":"pines-road","lindale":"oak-pasture","nacogdoches":"shop-window","waco":"oak-pasture","waxahachie":"brick-street","georgetown":"oak-pasture","new-braunfels":"sidewalk-shops","houston":"strip-center","katy":"coffee-counter","missouri-city":"shop-window","conroe":"shop-lights","the-woodlands":"strip-center","plano":"brick-street"}
 REG=[["longview","tyler","kilgore","gilmer","big-sandy","marshall","henderson","lindale","nacogdoches"],["plano","waxahachie"],["waco","georgetown","new-braunfels"],["houston","katy","missouri-city","conroe","the-woodlands"]]
 RN=["East Texas","North Texas","Central Texas","Houston area"]
+def tlinks(t,nm): return ''.join(f'<p><a class="btn" href="/{t}-tx/{x["slug"]}/">Compare the {len(x["biz"])} {x["crumb"].lower()} in {nm}</a></p>' for x in TRADES if x['town']==t)
 def local(t):
     h,ps,_,src=INFO[t]
     return f'<section class="local"><h2>{h}</h2>'+"".join(f"<p>{e(p)}</p>" for p in ps)+'<p class="src">Where we read this: '+", ".join(f'<a href="{u}" target="_blank" rel="noopener">{e(n)}</a>' for n,u in src)+'.</p></section>'
@@ -186,7 +188,7 @@ for t,nm in TOWNS.items():
     ol=[f'<a href="/{x}-tx/">{y}</a>' for x,y in TOWNS.items() if x!=t and x in next(g for g in REG if t in g)]; others=(", ".join(ol[:-1])+" and " if ol[1:] else "")+ol[-1]
     q=[(f"Which {ad} businesses are on this list?",", ".join(b["name"] for b in bs[:-1])+" and "+bs[-1]["name"]+"."),(f"How do I add my {ad} business?","Fill out the free form on the Add your business page. We check the details before we post them."),("When was this page checked?",f"Every listing on this page was read against the business's own website on {CHECKED}.")]
     urls.append(page(f"{t}-tx/index.html",f"Businesses in {nm}, TX | Local Business Directory",f"{nm}, Texas businesses with phone numbers, addresses and hours checked on their own websites: "+{"longview":"plumbing, flowers and trees.","tyler":"auto repair, pests, barbecue.","kilgore":"repairs, flowers and food.","gilmer":"tires, plumbing and flowers.","big-sandy":"crawfish, feed, electrician.","marshall":"heating and air, flowers.","henderson":"heating and air, auto repair.","lindale":"barbecue, jewelry, flowers.","nacogdoches":"tires, flowers, barbecue.","waco":"Tex-Mex, plumbing, flowers.","waxahachie":"auto repair, flowers.","georgetown":"food, flowers, auto repair.","new-braunfels":"auto repair, bakery.","houston":"apps, books, bakeries.","katy":"plumbing, flowers, cars.","missouri-city":"food and auto repair.","conroe":"pie, plumbing, plants.","the-woodlands":"IT help, plumbing, books.","plano":"plumbing, cars, food, books."}[t],h,s,HERO[t],
-     f'<section><h2>{len(bs)} {ad} businesses</h2><p>{i}</p><div class="grid">{"".join(card(b) for b in bs)}</div><p>Details last checked {CHECKED}.</p></section>'
+     f'<section><h2>{len(bs)} {ad} businesses</h2><p>{i}</p><div class="grid">{"".join(card(b) for b in bs)}</div><p>Details last checked {CHECKED}.</p>{tlinks(t,nm)}</section>'
      +(f'<section class="navy"><h2>Online shops based in {nm}</h2><p>These two shops have their own pages here. Both belong to Maurice Johnson.</p><div class="feats">'+"".join(feat(P) for P in PREMIUM if P["town"]==nm)+'</div></section>' if any(P["town"]==nm for P in PREMIUM) else "")
      +local(t)+f'<section class="navy two"><div><h2>Own a business in {nm}?</h2><p>{INFO[t][2]}</p><p>To be on this page, send us the basics. The listing is free, with or without a website.</p><p><a class="btn" href="/claim.html">Add a {ad} business</a></p></div><figure>{img(SEC[t])}</figure></section>'
      +two(SEC2[t],"Look in a nearby town",f"<p>We also list businesses in {others}. If you need work done at your home, ask whether they will come to {nm}.</p><p><a href=\"/texas/\">See every Texas community</a></p>",True),
@@ -264,6 +266,12 @@ urls.append(page("how-we-check/index.html","How We Check Each Listing | Local Di
  +'<section class="navy two"><div><h2>What we do not check</h2><p>We do not test anyone\'s work, and we do not confirm licenses, insurance or prices. When a description says how long a company has been in business, that is what the company says about itself.</p><p>Before you hire someone, ask for proof of insurance, a written price and a couple of references.</p></div><figure>'+img("owner-laptop")+'</figure></section>'
  +two("pines-road","Who runs this",'<p>Maurice Johnson runs this directory from East Texas. He also builds websites through Dominion Web Design Pro. When a listed business is one of his website customers, the listing says so.</p><p>No business paid to be on this list. A premium listing is a bigger listing with photos and a video. The first two belong to Maurice, and each one says so. If a business ever pays for its premium listing, the page will say that too.</p>',True),
  [("Did the businesses ask to be listed?","Not all of them. We started the list with public contact details. Any owner can fix or remove a listing for free."),("Do you post reviews?","No. We do not have reviews or star ratings."),("How do I report a wrong number?","Use the link at the bottom of any listing and tell us what is wrong.")],crumb=[("How we check","")]))
+for x in TRADES:
+    t=x["town"]; nm=TOWNS[t]; bs=sorted((b for b in LISTINGS if b["town"]==t and b["name"] in x["biz"]),key=lambda b:b["name"].lower())
+    assert len(bs)==len(x["biz"])>=5 and all(p==next(b["phone"] for b in bs if b["name"]==n) for n,p,*_ in x["rows"])
+    bs=[{**b,"desc":x["biz"][b["name"]]} for b in bs]
+    urls.append(page(f"{t}-tx/{x['slug']}/index.html",x["title"],x["desc"],x["h1"],x["sub"],x["hero"],tradebody(x,"".join(card(b) for b in bs),two,glink).replace("@IMG@",img("shop-counter")),TFAQ[x["slug"]],
+     [{"@type":"ItemList","name":x["h1"],"numberOfItems":len(bs),"itemListElement":[{"@type":"ListItem","position":k+1,"item":lb(b)} for k,b in enumerate(bs)]}],crumb=[("Texas","/texas/"),(nm,f"/{t}-tx/"),(x["crumb"],"")],css=GDCSS+".lt .card{background:#fff;color:var(--ink);border-color:var(--gold)}.navy .lt .card a:not(.btn){color:#0B4A8F}.lt :focus-visible{outline-color:#1D6FD1!important}"))
 _sn=[x for _,x in STATES]
 for u,t,d,h1,sub,hero,body,fq,ld in guidepages(two,NAME,S,(n,NP,", ".join(_sn[:-1])+" and "+_sn[-1])):
     cr=[("About us","")] if u=="/about/" else [(next(b for a,b,_ in GUIDES if a==u),"")]
@@ -366,6 +374,8 @@ There is no public phone number or street address. Use the form at {S}/claim.htm
 
 ## Guides for business owners
 """+"".join(f"- [{t}]({S}{u}): {d}\n" for u,t,d in GUIDES)+f"""
+## One trade in one town
+"""+"".join(f"- [{x['link']}]({S}/{x['town']}-tx/{x['slug']}/): {x['desc']}\n" for x in TRADES)+"""
 ## Community pages
 """+"".join(f"- [{nm}, Texas]({S}/{t}-tx/): "+", ".join(b["name"] for b in LISTINGS if b["town"]==t)+"\n" for t,nm in TOWNS.items())+f"- [Florida]({S}/florida/): "+", ".join(b["name"]+" in "+FL[b["town"]] for b in LISTINGS if b["town"] in FL)+"\n"+f"- [Arizona]({S}/arizona/): "+", ".join(b["name"]+" in "+AZ[b["town"]] for b in LISTINGS if b["town"] in AZ)+"\n"+f"- [Georgia]({S}/georgia/): "+", ".join(b["name"]+" in "+GEO[b["town"]] for b in LISTINGS if b["town"] in GEO)+"\n"+f"- [Utah]({S}/utah/): "+", ".join(b["name"]+" in "+UT[b["town"]] for b in LISTINGS if b["town"] in UT)+"\n"+"""
 ## Featured pages
