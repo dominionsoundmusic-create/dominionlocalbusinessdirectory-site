@@ -105,3 +105,4 @@ When Maurice says push: the drafts commit is marked [skip netlify] so it does no
 - Pushed live Dec 31 about 10:10 AM with Maurice's yes: both Carolina pages, the new listing in Georgetown and the welcome video offer. Checked on the live site.
 - Free-listing note emailed Dec 31 from maurice@dominionwebdesignpro.com, about 10:11 to 10:14 AM, with his yes: Fallon's, Raleigh Plumbing, Malaprop's (automatic reply came back), Blue Bicycle Books, Monument Cafe. Chapel Hill Tire BOUNCED (info@ address rejected); do not resend there.
 - Mark's directory answer updated Dec 31 (Carolinas, welcome video). The two $29 and $290 Stripe product descriptions now mention the welcome video (Dec 31, with his yes).
+- Dec 31, 2026: The Rapacke Law Group hours changed to Monday to Friday, 9 AM to 5 PM Eastern, on their word (email from citations@superpractice.ai, 2:56 PM). Home page and Florida page. Pushed with Maurice's yes.
