@@ -1,5 +1,7 @@
 # Every detail was read on the business's own website on CHECKED. Add a listing only after doing the same.
 CHECKED="December 27 to 31, 2026"
+CHECKED_HI="January 1, 2027"
+CHECKED_ALL="December 27, 2026 to January 1, 2027"
 TOWNS={"longview":"Longview","tyler":"Tyler","kilgore":"Kilgore","gilmer":"Gilmer","big-sandy":"Big Sandy","marshall":"Marshall","henderson":"Henderson","lindale":"Lindale","nacogdoches":"Nacogdoches","waco":"Waco","waxahachie":"Waxahachie","georgetown":"Georgetown","new-braunfels":"New Braunfels","houston":"Houston","katy":"Katy","missouri-city":"Missouri City","conroe":"Conroe","the-woodlands":"The Woodlands","plano":"Plano"}
 FL={"davie":"Davie","boca-raton":"Boca Raton","miami":"Miami"}  # Florida places, all shown on /florida/
 AZ={"phoenix":"Phoenix","tucson":"Tucson","yuma":"Yuma"}  # Arizona places, all shown on /arizona/
@@ -7,6 +9,7 @@ GEO={"decatur":"Decatur","atlanta":"Atlanta","marietta":"Marietta"}  # Georgia p
 UT={"saratoga-springs":"Saratoga Springs","bluffdale":"Bluffdale","salt-lake-city":"Salt Lake City","midvale":"Midvale","draper":"Draper","provo":"Provo"}  # Utah places, all shown on /utah/
 NC={"raleigh":"Raleigh","carrboro":"Carrboro","greensboro":"Greensboro","charlotte":"Charlotte","asheville":"Asheville"}  # North Carolina places, all shown on /north-carolina/
 SC={"columbia":"Columbia","charleston":"Charleston","greenville":"Greenville","spartanburg":"Spartanburg"}  # South Carolina places, all shown on /south-carolina/
+HI={"honolulu":"Honolulu","hilo":"Hilo","kahului":"Kahului","kaumakani":"Kaumakani"}  # Hawaii places, all shown on /hawaii/
 WD="Monday to Friday, "
 L=[
 ("longview","Napps Cooling, Heating & Plumbing","Heating, Air and Plumbing","1003 West Cotton St.","75604","903-758-6482","Phones answered 24 hours a day","https://nappsac.com/","Air conditioning, heating and plumbing work for homes and businesses. The company says the Napps family has owned it since 1957."),
@@ -184,6 +187,16 @@ L=[
 ("charleston","Blue Bicycle Books","Bookstore","420 King St.","29403","843-722-2666","Monday to Saturday, 10 AM to 7:30 PM. Sunday, 1 to 6 PM","https://bluebicyclebooks.com/","Used, rare and local books in a shop 172 feet long. It opened in 1995 under another name, and it runs a summer writing camp for kids."),
 ("greenville","M. Judson Booksellers","Bookstore","130 S Main St, Suite 200A","29601","864-603-2412","Monday to Thursday, 7:30 AM to 7 PM. Friday and Saturday, 7:30 AM to 9 PM. Sunday, 9 AM to 7 PM","https://mjudsonbooks.com/","A bookstore in the historic courthouse downtown, with its own kitchen for coffee, wine and lunch."),
 ("spartanburg","The Beacon Drive In","Restaurant","255 John B White Sr Boulevard","29306","864-585-9387","Monday to Thursday, 7 AM to 9 PM. Friday and Saturday, 7 AM to 10 PM. Sunday, 11 AM to 8 PM","https://www.beacondrivein.com/","Chili-cheese plates, barbecue, fried chicken and Southern iced tea, served since 1946."),
+("honolulu","Oahu Tours and Activities","Tours","1778 Ala Moana Blvd, Suite 203","96815","808-562-3222","Every day, 7:30 AM to 5:30 PM","https://www.wellnesstourismhawaii.com/pages/oahu-tours-and-activities","A walk-in desk in the Discovery Bay Center that books snorkel trips, island tours, Pearl Harbor tours and a Waikiki luau."),
+("honolulu","Oahu Med Spa","Med Spa","1188 Bishop St, Suite 1605","96813","808-501-1221","","https://www.wellnesstourismhawaii.com/pages/oahu-med-spa","IV therapy and hydration downtown. Its website says a clinician decides whether a treatment is right for you. Call for hours."),
+("honolulu","Helena's Hawaiian Food","Restaurant","1240 N. School St.","","808-845-8044","Tuesday to Friday, 10 AM to 7:30 PM","https://www.helenashawaiianfood.com/","Traditional Hawaiian food. Helen Chock opened it in 1946 on North King Street, and her grandson runs it now. You can order online."),
+("honolulu","Watanabe Floral","Florist","1618 N. Nimitz Hwy","96817","808-832-9360","Monday to Saturday, 9 AM to 4 PM","https://watanabefloral.com/","Bouquets, lei, and wedding and funeral flowers, with delivery in Honolulu. Its website also lists a number for text messages only."),
+("honolulu","Allens Plumbing","Plumbing","401 Puuhale Rd.","96819","808-599-5511","Open 24 hours, every day","https://www.allensplumbinghi.com/","Drains, sewer lines, water heaters and general plumbing since 1982, by its own account. It works on Maui too, at 808-877-6370."),
+("hilo","Basically Books","Bookstore","334 Kilauea Ave.","96720","808-961-0144","Monday to Saturday, 10 AM to 5 PM","https://www.basicallybooks.com/","An independent bookstore since 1985, with Hawaii books, maps and gifts."),
+("hilo","Kevin's Auto & Truck Repair","Auto Repair","177 A Makaala Street","96720","808-935-4650",WD+"8 AM to noon and 1 to 5 PM","https://www.kevinsautohilo.com/","Repair and upkeep for cars and trucks. A family-owned shop that dates its start in Hilo to 1999."),
+("kahului","Kahului Florist","Florist","201 Dairy Rd","96732","808-877-3951",WD+"8 AM to 4 PM. Saturday, 8 AM to noon","https://kahuluiflorist.com/","Flowers for weddings, funerals and every day, with delivery on Maui. Some arrangements can be ordered on its website."),
+("kahului","Maui Tree Pros","Tree Service","","","808-437-5081","Emergency calls 24 hours a day","https://mauitreeservice.com/","Tree trimming, tree removal, stump grinding and storm cleanup on Maui."),
+("kaumakani","Talk Story Bookstore","Bookstore","1-2600 Kaumualii Hwy, #3B","96747","808-335-6469","Tuesday to Saturday, 10 AM to 5 PM","https://www.talkstorybookstore.com/","On Kauai, and it calls itself the westernmost bookstore in the United States. It moved to Kaumakani and reopened there in June 2025."),
 ]
 K=("town","name","cat","street","zip","phone","hours","url","desc")
 LISTINGS=[dict(zip(K,x)) for x in L]
